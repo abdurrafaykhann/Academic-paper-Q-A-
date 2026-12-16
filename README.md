@@ -23,6 +23,9 @@ Activate it (`.venv\Scripts\activate` on Windows, `source .venv/bin/activate` el
 | Download and extract 400 papers | `make ingest` | `python -m paperqa.ingest` |
 | Split by document | `make splits` | `python -m paperqa.evalset splits` |
 | Count question-generation calls | `make questions-dry` | `python -m paperqa.evalset questions --dry-run` |
-| Generate questions (needs `ANTHROPIC_API_KEY`) | `make questions` | `python -m paperqa.evalset questions` |
+| Generate questions (Gemini/Groq key) | `make questions` | `python -m paperqa.evalset questions` |
+
+Question generation reads `GEMINI_API_KEY` and/or `GROQ_API_KEY` from the environment, or from a
+file given with `--env-file path/to/.env` (only those variables are read).
 
 Design choices and hardware limits: [docs/DECISIONS.md](docs/DECISIONS.md).

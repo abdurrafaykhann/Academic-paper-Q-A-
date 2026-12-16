@@ -40,11 +40,18 @@ Defaults picked where the brief was ambiguous or the hardware forced a choice.
   State this next to the ablation results.
 - A seeded sample of chunks per document, not every chunk: train 8, dev 5, test 5, OOC 3.
   All chunks would mean tens of thousands of API calls.
-- Model: `ANTHROPIC_MODEL`, default `claude-opus-5-5`, effort `low`, structured JSON output,
-  server-side refusal fallback enabled. A refusal yields no questions for that chunk.
+- Provider: the brief names the Anthropic API, but no Anthropic key was available, so questions
+  come from the Gemini and Groq free tiers (`--backend free`, default). Order:
+  gemini-3.5-flash-lite, gemini-3.1-flash-lite, then Groq gpt-oss-120b, gpt-oss-20b, qwen3.8-27b.
+  Each question records the model that wrote it. `--backend anthropic` still works.
+- 6 passages per request to fit daily request limits. Test, OOC and dev chunks go first; if
+  quotas run out, the run logs what is pending and a rerun resumes from the cache.
+- Only public arXiv text is sent to these APIs.
 - Filters: must end in `?` with 6-45 words; no references to "the paper/passage/table N";
   no 8-word run copied from the passage; token Jaccard >= 0.8 counts as a near-duplicate.
 - Test and OOC questions are deduplicated first, so a train question never displaces one.
+- A first live trial showed some under-specified questions (mostly from gpt-oss), so the
+  prompt now requires the research problem or domain in every question.
 - Hand review: **not done yet** (needs generated questions). `make review` writes 50 rows to
   `data/review_sample.csv`; after labelling, `python -m paperqa.evalset score-review`.
 
