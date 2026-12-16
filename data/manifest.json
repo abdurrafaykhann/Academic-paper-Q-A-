@@ -1,0 +1,2802 @@
+[
+  {
+    "doc_id": "2412.16963",
+    "version_id": "2412.16963v2",
+    "title": "LH-Mix: Local Hierarchy Correlation Guided Mixup over Hierarchical Prompt Tuning",
+    "published": "2024-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2412.16963v2"
+  },
+  {
+    "doc_id": "2412.16855",
+    "version_id": "2412.16855v2",
+    "title": "GME: Improving Universal Multimodal Retrieval by Multimodal LLMs",
+    "published": "2024-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2412.16855v2"
+  },
+  {
+    "doc_id": "2412.07430",
+    "version_id": "2412.07430v2",
+    "title": "Knowledge Graph Guided Evaluation of Abstention Techniques",
+    "published": "2024-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2412.07430v2"
+  },
+  {
+    "doc_id": "2412.17821",
+    "version_id": "2412.17821v1",
+    "title": "The Rosetta Paradox: Domain-Specific Performance Inversions in Large Language Models",
+    "published": "2024-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2412.17821v1"
+  },
+  {
+    "doc_id": "2412.06654",
+    "version_id": "2412.06654v1",
+    "title": "GEAR: A Simple GENERATE, EMBED, AVERAGE AND RANK Approach for Unsupervised Reverse Dictionary",
+    "published": "2024-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2412.06654v1"
+  },
+  {
+    "doc_id": "2412.07380",
+    "version_id": "2412.07380v3",
+    "title": "SpecFuse: Ensembling Large Language Models via Next-Segment Prediction",
+    "published": "2024-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2412.07380v3"
+  },
+  {
+    "doc_id": "2412.17825",
+    "version_id": "2412.17825v1",
+    "title": "Leveraging Sentiment for Offensive Text Classification",
+    "published": "2024-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2412.17825v1"
+  },
+  {
+    "doc_id": "2412.06951",
+    "version_id": "2412.06951v1",
+    "title": "Analysing Public Transport User Sentiment on Low Resource Multilingual Data",
+    "published": "2024-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2412.06951v1"
+  },
+  {
+    "doc_id": "2412.07019",
+    "version_id": "2412.07019v1",
+    "title": "Assessing the Impact of Conspiracy Theories Using Large Language Models",
+    "published": "2024-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2412.07019v1"
+  },
+  {
+    "doc_id": "2412.07334",
+    "version_id": "2412.07334v2",
+    "title": "Frame Representation Hypothesis: Multi-Token LLM Interpretability and Concept-Guided Text Generation",
+    "published": "2024-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2412.07334v2"
+  },
+  {
+    "doc_id": "2412.06738",
+    "version_id": "2412.06738v1",
+    "title": "JAPAGEN: Efficient Few/Zero-shot Learning via Japanese Training Dataset Generation with LLM",
+    "published": "2024-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2412.06738v1"
+  },
+  {
+    "doc_id": "2412.07388",
+    "version_id": "2412.07388v1",
+    "title": "A Review of Challenges in Speech-based Conversational AI for Elderly Care",
+    "published": "2024-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2412.07388v1"
+  },
+  {
+    "doc_id": "2412.07462",
+    "version_id": "2412.07462v1",
+    "title": "Bilingual BSARD: Extending Statutory Article Retrieval to Dutch",
+    "published": "2024-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2412.07462v1"
+  },
+  {
+    "doc_id": "2412.07108",
+    "version_id": "2412.07108v1",
+    "title": "Improving the Natural Language Inference robustness to hard dataset by data augmentation and preprocessing",
+    "published": "2024-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2412.07108v1"
+  },
+  {
+    "doc_id": "2412.07633",
+    "version_id": "2412.07633v1",
+    "title": "ChocoLlama: Lessons Learned From Teaching Llamas Dutch",
+    "published": "2024-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2412.07633v1"
+  },
+  {
+    "doc_id": "2412.07682",
+    "version_id": "2412.07682v5",
+    "title": "TRIM: Token Reduction and Inference Modeling for Cost-Effective Language Generation",
+    "published": "2024-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2412.07682v5"
+  },
+  {
+    "doc_id": "2412.07367",
+    "version_id": "2412.07367v3",
+    "title": "My Words Imply Your Opinion: Reader Agent-based Propagation Enhancement for Personalized Implicit Emotion Analysis",
+    "published": "2024-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2412.07367v3"
+  },
+  {
+    "doc_id": "2501.02795",
+    "version_id": "2501.02795v3",
+    "title": "InfiFusion: A Unified Framework for Enhanced Cross-Model Reasoning via LLM Fusion",
+    "published": "2025-01-06",
+    "pdf_url": "https://arxiv.org/pdf/2501.02795v3"
+  },
+  {
+    "doc_id": "2501.03403",
+    "version_id": "2501.03403v3",
+    "title": "BoundingDocs: a Unified Dataset for Document Question Answering with Spatial Annotations",
+    "published": "2025-01-06",
+    "pdf_url": "https://arxiv.org/pdf/2501.03403v3"
+  },
+  {
+    "doc_id": "2501.02891",
+    "version_id": "2501.02891v2",
+    "title": "Explaining Humour Style Classifications: An XAI Approach to Understanding Computational Humour Analysis",
+    "published": "2025-01-06",
+    "pdf_url": "https://arxiv.org/pdf/2501.02891v2"
+  },
+  {
+    "doc_id": "2501.03370",
+    "version_id": "2501.03370v1",
+    "title": "Advanced Machine Learning Techniques for Social Support Detection on Social Media",
+    "published": "2025-01-06",
+    "pdf_url": "https://arxiv.org/pdf/2501.03370v1"
+  },
+  {
+    "doc_id": "2501.04303",
+    "version_id": "2501.04303v2",
+    "title": "Graph-Based Multimodal Contrastive Learning for Chart Question Answering",
+    "published": "2025-01-08",
+    "pdf_url": "https://arxiv.org/pdf/2501.04303v2"
+  },
+  {
+    "doc_id": "2501.17615",
+    "version_id": "2501.17615v2",
+    "title": "Cross-lingual Embedding Clustering for Hierarchical Softmax in Low-Resource Multilingual Speech Recognition",
+    "published": "2025-01-29",
+    "pdf_url": "https://arxiv.org/pdf/2501.17615v2"
+  },
+  {
+    "doc_id": "2501.17399",
+    "version_id": "2501.17399v2",
+    "title": "MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs",
+    "published": "2025-01-29",
+    "pdf_url": "https://arxiv.org/pdf/2501.17399v2"
+  },
+  {
+    "doc_id": "2501.04249",
+    "version_id": "2501.04249v2",
+    "title": "IOLBENCH: Benchmarking LLMs on Linguistic Reasoning",
+    "published": "2025-01-08",
+    "pdf_url": "https://arxiv.org/pdf/2501.04249v2"
+  },
+  {
+    "doc_id": "2501.17994",
+    "version_id": "2501.17994v1",
+    "title": "InnerThoughts: Disentangling Representations and Predictions in Large Language Models",
+    "published": "2025-01-29",
+    "pdf_url": "https://arxiv.org/pdf/2501.17994v1"
+  },
+  {
+    "doc_id": "2501.17581",
+    "version_id": "2501.17581v2",
+    "title": "CSEval: Towards Automated, Multi-Dimensional, and Reference-Free Counterspeech Evaluation using Auto-Calibrated LLMs",
+    "published": "2025-01-29",
+    "pdf_url": "https://arxiv.org/pdf/2501.17581v2"
+  },
+  {
+    "doc_id": "2501.05487",
+    "version_id": "2501.05487v1",
+    "title": "The Future of AI: Exploring the Potential of Large Concept Models",
+    "published": "2025-01-08",
+    "pdf_url": "https://arxiv.org/pdf/2501.05487v1"
+  },
+  {
+    "doc_id": "2501.02844",
+    "version_id": "2501.02844v4",
+    "title": "GORAG: Graph-based Online Retrieval Augmented Generation for Dynamic Few-shot Social Media Text Classification",
+    "published": "2025-01-06",
+    "pdf_url": "https://arxiv.org/pdf/2501.02844v4"
+  },
+  {
+    "doc_id": "2501.03172",
+    "version_id": "2501.03172v1",
+    "title": "GLiREL -- Generalist Model for Zero-Shot Relation Extraction",
+    "published": "2025-01-06",
+    "pdf_url": "https://arxiv.org/pdf/2501.03172v1"
+  },
+  {
+    "doc_id": "2501.18649",
+    "version_id": "2501.18649v1",
+    "title": "Fake News Detection After LLM Laundering: Measurement and Explanation",
+    "published": "2025-01-29",
+    "pdf_url": "https://arxiv.org/pdf/2501.18649v1"
+  },
+  {
+    "doc_id": "2501.17840",
+    "version_id": "2501.17840v1",
+    "title": "Learning Beyond the Surface: How Far Can Continual Pre-Training with LoRA Enhance LLMs' Domain-Specific Insight Learning?",
+    "published": "2025-01-29",
+    "pdf_url": "https://arxiv.org/pdf/2501.17840v1"
+  },
+  {
+    "doc_id": "2501.04799",
+    "version_id": "2501.04799v1",
+    "title": "Cued Speech Generation Leveraging a Pre-trained Audiovisual Text-to-Speech Model",
+    "published": "2025-01-08",
+    "pdf_url": "https://arxiv.org/pdf/2501.04799v1"
+  },
+  {
+    "doc_id": "2501.02869",
+    "version_id": "2501.02869v1",
+    "title": "IIMedGPT: Promoting Large Language Model Capabilities of Medical Tasks by Efficient Human Preference Alignment",
+    "published": "2025-01-06",
+    "pdf_url": "https://arxiv.org/pdf/2501.02869v1"
+  },
+  {
+    "doc_id": "2502.14838",
+    "version_id": "2502.14838v1",
+    "title": "Revealing and Mitigating Over-Attention in Knowledge Editing",
+    "published": "2025-02-20",
+    "pdf_url": "https://arxiv.org/pdf/2502.14838v1"
+  },
+  {
+    "doc_id": "2502.09247",
+    "version_id": "2502.09247v1",
+    "title": "The Joint Entity-Relation Extraction Model Based on Span and Interactive Fusion Representation for Chinese Medical Texts with Complex Semantics",
+    "published": "2025-02-13",
+    "pdf_url": "https://arxiv.org/pdf/2502.09247v1"
+  },
+  {
+    "doc_id": "2502.09056",
+    "version_id": "2502.09056v3",
+    "title": "Adapting Language-Specific LLMs to a Reasoning Model in One Day via Model Merging -- An Open Recipe",
+    "published": "2025-02-13",
+    "pdf_url": "https://arxiv.org/pdf/2502.09056v3"
+  },
+  {
+    "doc_id": "2502.09814",
+    "version_id": "2502.09814v1",
+    "title": "INJONGO: A Multicultural Intent Detection and Slot-filling Dataset for 16 African Languages",
+    "published": "2025-02-13",
+    "pdf_url": "https://arxiv.org/pdf/2502.09814v1"
+  },
+  {
+    "doc_id": "2502.14759",
+    "version_id": "2502.14759v1",
+    "title": "On the Influence of Context Size and Model Choice in Retrieval-Augmented Generation Systems",
+    "published": "2025-02-20",
+    "pdf_url": "https://arxiv.org/pdf/2502.14759v1"
+  },
+  {
+    "doc_id": "2502.09640",
+    "version_id": "2502.09640v1",
+    "title": "Online Social Support Detection in Spanish Social Media Texts",
+    "published": "2025-02-10",
+    "pdf_url": "https://arxiv.org/pdf/2502.09640v1"
+  },
+  {
+    "doc_id": "2502.15573",
+    "version_id": "2502.15573v1",
+    "title": "A Survey of QUD Models for Discourse Processing",
+    "published": "2025-02-13",
+    "pdf_url": "https://arxiv.org/pdf/2502.15573v1"
+  },
+  {
+    "doc_id": "2502.06604",
+    "version_id": "2502.06604v2",
+    "title": "Do we really have to filter out random noise in pre-training data for language models?",
+    "published": "2025-02-10",
+    "pdf_url": "https://arxiv.org/pdf/2502.06604v2"
+  },
+  {
+    "doc_id": "2502.06666",
+    "version_id": "2502.06666v1",
+    "title": "Automatic Evaluation of Healthcare LLMs Beyond Question-Answering",
+    "published": "2025-02-10",
+    "pdf_url": "https://arxiv.org/pdf/2502.06666v1"
+  },
+  {
+    "doc_id": "2502.06652",
+    "version_id": "2502.06652v1",
+    "title": "Transparent NLP: Using RAG and LLM Alignment for Privacy Q&A",
+    "published": "2025-02-10",
+    "pdf_url": "https://arxiv.org/pdf/2502.06652v1"
+  },
+  {
+    "doc_id": "2502.06533",
+    "version_id": "2502.06533v1",
+    "title": "Ignore the KL Penalty! Boosting Exploration on Critical Tokens to Enhance RL Fine-Tuning",
+    "published": "2025-02-10",
+    "pdf_url": "https://arxiv.org/pdf/2502.06533v1"
+  },
+  {
+    "doc_id": "2502.09646",
+    "version_id": "2502.09646v1",
+    "title": "Language Shift or Maintenance? An Intergenerational Study of the Tibetan Community in Saudi Arabia",
+    "published": "2025-02-10",
+    "pdf_url": "https://arxiv.org/pdf/2502.09646v1"
+  },
+  {
+    "doc_id": "2502.08972",
+    "version_id": "2502.08972v3",
+    "title": "Tuning-Free Personalized Alignment via Trial-Error-Explain In-Context Learning",
+    "published": "2025-02-13",
+    "pdf_url": "https://arxiv.org/pdf/2502.08972v3"
+  },
+  {
+    "doc_id": "2502.09086",
+    "version_id": "2502.09086v1",
+    "title": "A Hybrid Model for Few-Shot Text Classification Using Transfer and Meta-Learning",
+    "published": "2025-02-13",
+    "pdf_url": "https://arxiv.org/pdf/2502.09086v1"
+  },
+  {
+    "doc_id": "2502.06470",
+    "version_id": "2502.06470v1",
+    "title": "A Survey of Theory of Mind in Large Language Models: Evaluations, Representations, and Safety Risks",
+    "published": "2025-02-10",
+    "pdf_url": "https://arxiv.org/pdf/2502.06470v1"
+  },
+  {
+    "doc_id": "2502.14829",
+    "version_id": "2502.14829v4",
+    "title": "Measuring Chain of Thought Faithfulness by Unlearning Reasoning Steps",
+    "published": "2025-02-20",
+    "pdf_url": "https://arxiv.org/pdf/2502.14829v4"
+  },
+  {
+    "doc_id": "2502.06703",
+    "version_id": "2502.06703v1",
+    "title": "Can 1B LLM Surpass 405B LLM? Rethinking Compute-Optimal Test-Time Scaling",
+    "published": "2025-02-10",
+    "pdf_url": "https://arxiv.org/pdf/2502.06703v1"
+  },
+  {
+    "doc_id": "2503.22714",
+    "version_id": "2503.22714v1",
+    "title": "TRIDIS: A Comprehensive Medieval and Early Modern Corpus for HTR and NER",
+    "published": "2025-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2503.22714v1"
+  },
+  {
+    "doc_id": "2503.19498",
+    "version_id": "2503.19498v6",
+    "title": "DomainCQA: Crafting Knowledge-Intensive QA from Domain-Specific Charts",
+    "published": "2025-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2503.19498v6"
+  },
+  {
+    "doc_id": "2503.19265",
+    "version_id": "2503.19265v3",
+    "title": "PHEONA: An Evaluation Framework for Large Language Model-based Approaches to Computational Phenotyping",
+    "published": "2025-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2503.19265v3"
+  },
+  {
+    "doc_id": "2503.19877",
+    "version_id": "2503.19877v3",
+    "title": "Scaling Evaluation-time Compute with Reasoning Models as Evaluators",
+    "published": "2025-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2503.19877v3"
+  },
+  {
+    "doc_id": "2503.23483",
+    "version_id": "2503.23483v1",
+    "title": "Order Independence With Finetuning",
+    "published": "2025-03-30",
+    "pdf_url": "https://arxiv.org/pdf/2503.23483v1"
+  },
+  {
+    "doc_id": "2503.23523",
+    "version_id": "2503.23523v1",
+    "title": "Question-Aware Knowledge Graph Prompting for Enhancing Large Language Models",
+    "published": "2025-03-30",
+    "pdf_url": "https://arxiv.org/pdf/2503.23523v1"
+  },
+  {
+    "doc_id": "2503.23427",
+    "version_id": "2503.23427v3",
+    "title": "CoRanking: Collaborative Ranking with Small and Large Ranking Agents",
+    "published": "2025-03-30",
+    "pdf_url": "https://arxiv.org/pdf/2503.23427v3"
+  },
+  {
+    "doc_id": "2503.19633",
+    "version_id": "2503.19633v1",
+    "title": "1.4 Million Open-Source Distilled Reasoning Dataset to Empower Large Language Model Training",
+    "published": "2025-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2503.19633v1"
+  },
+  {
+    "doc_id": "2503.20007",
+    "version_id": "2503.20007v1",
+    "title": "Low-resource Machine Translation for Code-switched Kazakh-Russian Language Pair",
+    "published": "2025-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2503.20007v1"
+  },
+  {
+    "doc_id": "2503.19279",
+    "version_id": "2503.19279v1",
+    "title": "Machine-assisted writing evaluation: Exploring pre-trained language models in analyzing argumentative moves",
+    "published": "2025-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2503.19279v1"
+  },
+  {
+    "doc_id": "2503.12370",
+    "version_id": "2503.12370v2",
+    "title": "Understanding Common Ground Misalignment in Goal-Oriented Dialog: A Case-Study with Ubuntu Chat Logs",
+    "published": "2025-03-16",
+    "pdf_url": "https://arxiv.org/pdf/2503.12370v2"
+  },
+  {
+    "doc_id": "2503.12576",
+    "version_id": "2503.12576v1",
+    "title": "RaSA: Rank-Sharing Low-Rank Adaptation",
+    "published": "2025-03-16",
+    "pdf_url": "https://arxiv.org/pdf/2503.12576v1"
+  },
+  {
+    "doc_id": "2503.13551",
+    "version_id": "2503.13551v5",
+    "title": "Towards Hierarchical Multi-Step Reward Models for Enhanced Reasoning in Large Language Models",
+    "published": "2025-03-16",
+    "pdf_url": "https://arxiv.org/pdf/2503.13551v5"
+  },
+  {
+    "doc_id": "2503.19309",
+    "version_id": "2503.19309v1",
+    "title": "Iterative Hypothesis Generation for Scientific Discovery with Monte Carlo Nash Equilibrium Self-Refining Trees",
+    "published": "2025-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2503.19309v1"
+  },
+  {
+    "doc_id": "2504.00042",
+    "version_id": "2504.00042v2",
+    "title": "Beyond the Reported Cutoff: Where Large Language Models Fall Short on Financial Knowledge",
+    "published": "2025-03-30",
+    "pdf_url": "https://arxiv.org/pdf/2504.00042v2"
+  },
+  {
+    "doc_id": "2503.19598",
+    "version_id": "2503.19598v1",
+    "title": "The Greatest Good Benchmark: Measuring LLMs' Alignment with Utilitarian Moral Dilemmas",
+    "published": "2025-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2503.19598v1"
+  },
+  {
+    "doc_id": "2503.12347",
+    "version_id": "2503.12347v2",
+    "title": "Synthesizing Privacy-Preserving Text Data via Finetuning without Finetuning Billion-Scale LLMs",
+    "published": "2025-03-16",
+    "pdf_url": "https://arxiv.org/pdf/2503.12347v2"
+  },
+  {
+    "doc_id": "2504.04060",
+    "version_id": "2504.04060v2",
+    "title": "VocalNet: Speech LLM with Multi-Token Prediction for Faster and High-Quality Generation",
+    "published": "2025-04-05",
+    "pdf_url": "https://arxiv.org/pdf/2504.04060v2"
+  },
+  {
+    "doc_id": "2504.04216",
+    "version_id": "2504.04216v2",
+    "title": "A Perplexity and Menger Curvature-Based Approach for Similarity Evaluation of Large Language Models",
+    "published": "2025-04-05",
+    "pdf_url": "https://arxiv.org/pdf/2504.04216v2"
+  },
+  {
+    "doc_id": "2504.16778",
+    "version_id": "2504.16778v2",
+    "title": "Evaluation Framework for AI Systems in \"the Wild\"",
+    "published": "2025-04-23",
+    "pdf_url": "https://arxiv.org/pdf/2504.16778v2"
+  },
+  {
+    "doc_id": "2504.16448",
+    "version_id": "2504.16448v1",
+    "title": "EMRModel: A Large Language Model for Extracting Medical Consultation Dialogues into Structured Medical Records",
+    "published": "2025-04-23",
+    "pdf_url": "https://arxiv.org/pdf/2504.16448v1"
+  },
+  {
+    "doc_id": "2504.04295",
+    "version_id": "2504.04295v1",
+    "title": "Dynamic Hedging Strategies in Derivatives Markets with LLM-Driven Sentiment and News Analytics",
+    "published": "2025-04-05",
+    "pdf_url": "https://arxiv.org/pdf/2504.04295v1"
+  },
+  {
+    "doc_id": "2504.04141",
+    "version_id": "2504.04141v4",
+    "title": "Self-Adaptive Cognitive Debiasing for Large Language Models in Decision-Making",
+    "published": "2025-04-05",
+    "pdf_url": "https://arxiv.org/pdf/2504.04141v4"
+  },
+  {
+    "doc_id": "2504.16913",
+    "version_id": "2504.16913v1",
+    "title": "Tracing Thought: Using Chain-of-Thought Reasoning to Identify the LLM Behind AI-Generated Text",
+    "published": "2025-04-23",
+    "pdf_url": "https://arxiv.org/pdf/2504.16913v1"
+  },
+  {
+    "doc_id": "2504.12516",
+    "version_id": "2504.12516v1",
+    "title": "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents",
+    "published": "2025-04-16",
+    "pdf_url": "https://arxiv.org/pdf/2504.12516v1"
+  },
+  {
+    "doc_id": "2504.16511",
+    "version_id": "2504.16511v2",
+    "title": "QuaDMix: Quality-Diversity Balanced Data Selection for Efficient LLM Pretraining",
+    "published": "2025-04-23",
+    "pdf_url": "https://arxiv.org/pdf/2504.16511v2"
+  },
+  {
+    "doc_id": "2504.16754",
+    "version_id": "2504.16754v1",
+    "title": "HEMA : A Hippocampus-Inspired Extended Memory Architecture for Long-Context AI Conversations",
+    "published": "2025-04-23",
+    "pdf_url": "https://arxiv.org/pdf/2504.16754v1"
+  },
+  {
+    "doc_id": "2504.16394",
+    "version_id": "2504.16394v3",
+    "title": "ConTextual: Improving Clinical Text Summarization in LLMs with Context-preserving Token Filtering and Knowledge Graphs",
+    "published": "2025-04-23",
+    "pdf_url": "https://arxiv.org/pdf/2504.16394v3"
+  },
+  {
+    "doc_id": "2504.16460",
+    "version_id": "2504.16460v2",
+    "title": "T-VEC: A Telecom-Specific Vectorization Model with Enhanced Semantic Understanding via Deep Triplet Loss Fine-Tuning",
+    "published": "2025-04-23",
+    "pdf_url": "https://arxiv.org/pdf/2504.16460v2"
+  },
+  {
+    "doc_id": "2504.11952",
+    "version_id": "2504.11952v4",
+    "title": "Robust and Fine-Grained Detection of AI Generated Texts",
+    "published": "2025-04-16",
+    "pdf_url": "https://arxiv.org/pdf/2504.11952v4"
+  },
+  {
+    "doc_id": "2504.12187",
+    "version_id": "2504.12187v1",
+    "title": "What Do Large Language Models Know? Tacit Knowledge as a Potential Causal-Explanatory Structure",
+    "published": "2025-04-16",
+    "pdf_url": "https://arxiv.org/pdf/2504.12187v1"
+  },
+  {
+    "doc_id": "2504.16574",
+    "version_id": "2504.16574v1",
+    "title": "PIS: Linking Importance Sampling and Attention Mechanisms for Efficient Prompt Compression",
+    "published": "2025-04-23",
+    "pdf_url": "https://arxiv.org/pdf/2504.16574v1"
+  },
+  {
+    "doc_id": "2504.16677",
+    "version_id": "2504.16677v1",
+    "title": "A Post-trainer's Guide to Multilingual Training Data: Uncovering Cross-lingual Transfer Dynamics",
+    "published": "2025-04-23",
+    "pdf_url": "https://arxiv.org/pdf/2504.16677v1"
+  },
+  {
+    "doc_id": "2504.11814",
+    "version_id": "2504.11814v1",
+    "title": "ARWI: Arabic Write and Improve",
+    "published": "2025-04-16",
+    "pdf_url": "https://arxiv.org/pdf/2504.11814v1"
+  },
+  {
+    "doc_id": "2505.24621",
+    "version_id": "2505.24621v3",
+    "title": "Benchmarking Large Language Models for Cryptanalysis and Side-Channel Vulnerabilities",
+    "published": "2025-05-30",
+    "pdf_url": "https://arxiv.org/pdf/2505.24621v3"
+  },
+  {
+    "doc_id": "2505.22765",
+    "version_id": "2505.22765v3",
+    "title": "StressTest: Can YOUR Speech LM Handle the Stress?",
+    "published": "2025-05-28",
+    "pdf_url": "https://arxiv.org/pdf/2505.22765v3"
+  },
+  {
+    "doc_id": "2505.22296",
+    "version_id": "2505.22296v2",
+    "title": "360-LLaMA-Factory: Plug & Play Sequence Parallelism for Long Post-Training",
+    "published": "2025-05-28",
+    "pdf_url": "https://arxiv.org/pdf/2505.22296v2"
+  },
+  {
+    "doc_id": "2506.00312",
+    "version_id": "2506.00312v1",
+    "title": "An evaluation of LLMs for generating movie reviews: GPT-4o, Gemini-2.0 and DeepSeek-V3",
+    "published": "2025-05-30",
+    "pdf_url": "https://arxiv.org/pdf/2506.00312v1"
+  },
+  {
+    "doc_id": "2505.22338",
+    "version_id": "2505.22338v2",
+    "title": "Text2Grad: Reinforcement Learning from Natural Language Feedback",
+    "published": "2025-05-28",
+    "pdf_url": "https://arxiv.org/pdf/2505.22338v2"
+  },
+  {
+    "doc_id": "2505.24778",
+    "version_id": "2505.24778v3",
+    "title": "Revisiting Epistemic Markers in Confidence Estimation: Can Markers Accurately Reflect Large Language Models' Uncertainty?",
+    "published": "2025-05-30",
+    "pdf_url": "https://arxiv.org/pdf/2505.24778v3"
+  },
+  {
+    "doc_id": "2505.22830",
+    "version_id": "2505.22830v3",
+    "title": "What Has Been Lost with Synthetic Evaluation?",
+    "published": "2025-05-28",
+    "pdf_url": "https://arxiv.org/pdf/2505.22830v3"
+  },
+  {
+    "doc_id": "2505.23840",
+    "version_id": "2505.23840v4",
+    "title": "Measuring Sycophancy of Language Models in Multi-turn Dialogues",
+    "published": "2025-05-28",
+    "pdf_url": "https://arxiv.org/pdf/2505.23840v4"
+  },
+  {
+    "doc_id": "2505.17043",
+    "version_id": "2505.17043v1",
+    "title": "QRA++: Quantified Reproducibility Assessment for Common Types of Results in Natural Language Processing",
+    "published": "2025-05-13",
+    "pdf_url": "https://arxiv.org/pdf/2505.17043v1"
+  },
+  {
+    "doc_id": "2505.08600",
+    "version_id": "2505.08600v1",
+    "title": "Automatic Task Detection and Heterogeneous LLM Speculative Decoding",
+    "published": "2025-05-13",
+    "pdf_url": "https://arxiv.org/pdf/2505.08600v1"
+  },
+  {
+    "doc_id": "2505.24701",
+    "version_id": "2505.24701v1",
+    "title": "Multi-Domain ABSA Conversation Dataset Generation via LLMs for Real-World Evaluation and Model Comparison",
+    "published": "2025-05-30",
+    "pdf_url": "https://arxiv.org/pdf/2505.24701v1"
+  },
+  {
+    "doc_id": "2505.22563",
+    "version_id": "2505.22563v3",
+    "title": "Do Large Language Models Think Like the Brain? Sentence-Level Evidences from Layer-Wise Embeddings and fMRI",
+    "published": "2025-05-28",
+    "pdf_url": "https://arxiv.org/pdf/2505.22563v3"
+  },
+  {
+    "doc_id": "2505.24754",
+    "version_id": "2505.24754v1",
+    "title": "Don't Reinvent the Wheel: Efficient Instruction-Following Text Embedding based on Guided Space Transformation",
+    "published": "2025-05-30",
+    "pdf_url": "https://arxiv.org/pdf/2505.24754v1"
+  },
+  {
+    "doc_id": "2505.24757",
+    "version_id": "2505.24757v2",
+    "title": "LGAR: Zero-Shot LLM-Guided Neural Ranking for Abstract Screening in Systematic Literature Reviews",
+    "published": "2025-05-30",
+    "pdf_url": "https://arxiv.org/pdf/2505.24757v2"
+  },
+  {
+    "doc_id": "2505.22323",
+    "version_id": "2505.22323v5",
+    "title": "Advancing Expert Specialization for Better MoE",
+    "published": "2025-05-28",
+    "pdf_url": "https://arxiv.org/pdf/2505.22323v5"
+  },
+  {
+    "doc_id": "2505.22945",
+    "version_id": "2505.22945v2",
+    "title": "OWL: Probing Cross-Lingual Recall of Memorized Texts via World Literature",
+    "published": "2025-05-28",
+    "pdf_url": "https://arxiv.org/pdf/2505.22945v2"
+  },
+  {
+    "doc_id": "2505.17042",
+    "version_id": "2505.17042v1",
+    "title": "VLM-KG: Multimodal Radiology Knowledge Graph Generation",
+    "published": "2025-05-13",
+    "pdf_url": "https://arxiv.org/pdf/2505.17042v1"
+  },
+  {
+    "doc_id": "2506.02740",
+    "version_id": "2506.02740v1",
+    "title": "Stereotypical gender actions can be extracted from Web text",
+    "published": "2025-06-03",
+    "pdf_url": "https://arxiv.org/pdf/2506.02740v1"
+  },
+  {
+    "doc_id": "2506.14248",
+    "version_id": "2506.14248v1",
+    "title": "Re-Initialization Token Learning for Tool-Augmented Large Language Models",
+    "published": "2025-06-17",
+    "pdf_url": "https://arxiv.org/pdf/2506.14248v1"
+  },
+  {
+    "doc_id": "2506.14157",
+    "version_id": "2506.14157v1",
+    "title": "DCRM: A Heuristic to Measure Response Pair Quality in Preference Optimization",
+    "published": "2025-06-17",
+    "pdf_url": "https://arxiv.org/pdf/2506.14157v1"
+  },
+  {
+    "doc_id": "2506.12618",
+    "version_id": "2506.12618v2",
+    "title": "OpenUnlearning: Accelerating LLM Unlearning via Unified Benchmarking of Methods and Metrics",
+    "published": "2025-06-14",
+    "pdf_url": "https://arxiv.org/pdf/2506.12618v2"
+  },
+  {
+    "doc_id": "2506.17294",
+    "version_id": "2506.17294v3",
+    "title": "From Multimodal Perception to Strategic Reasoning: A Survey on AI-Generated Game Commentary",
+    "published": "2025-06-17",
+    "pdf_url": "https://arxiv.org/pdf/2506.17294v3"
+  },
+  {
+    "doc_id": "2506.12607",
+    "version_id": "2506.12607v1",
+    "title": "Towards Building General Purpose Embedding Models for Industry 4.0 Agents",
+    "published": "2025-06-14",
+    "pdf_url": "https://arxiv.org/pdf/2506.12607v1"
+  },
+  {
+    "doc_id": "2506.14767",
+    "version_id": "2506.14767v1",
+    "title": "A Variational Framework for Improving Naturalness in Generative Spoken Language Models",
+    "published": "2025-06-17",
+    "pdf_url": "https://arxiv.org/pdf/2506.14767v1"
+  },
+  {
+    "doc_id": "2506.02533",
+    "version_id": "2506.02533v2",
+    "title": "Machine Learning for Enhancing Deliberation in Online Political Discussions and Participatory Processes: A Survey",
+    "published": "2025-06-03",
+    "pdf_url": "https://arxiv.org/pdf/2506.02533v2"
+  },
+  {
+    "doc_id": "2506.14345",
+    "version_id": "2506.14345v1",
+    "title": "A Vision for Geo-Temporal Deep Research Systems: Towards Comprehensive, Transparent, and Reproducible Geo-Temporal Information Synthesis",
+    "published": "2025-06-17",
+    "pdf_url": "https://arxiv.org/pdf/2506.14345v1"
+  },
+  {
+    "doc_id": "2506.02818",
+    "version_id": "2506.02818v1",
+    "title": "ProcrustesGPT: Compressing LLMs with Structured Matrices and Orthogonal Transformations",
+    "published": "2025-06-03",
+    "pdf_url": "https://arxiv.org/pdf/2506.02818v1"
+  },
+  {
+    "doc_id": "2506.12577",
+    "version_id": "2506.12577v1",
+    "title": "OneEval: Benchmarking LLM Knowledge-intensive Reasoning over Diverse Knowledge Bases",
+    "published": "2025-06-14",
+    "pdf_url": "https://arxiv.org/pdf/2506.12577v1"
+  },
+  {
+    "doc_id": "2506.03303",
+    "version_id": "2506.03303v2",
+    "title": "Hopscotch: Discovering and Skipping Redundancies in Language Models",
+    "published": "2025-06-03",
+    "pdf_url": "https://arxiv.org/pdf/2506.03303v2"
+  },
+  {
+    "doc_id": "2506.14702",
+    "version_id": "2506.14702v1",
+    "title": "Treasure Hunt: Real-time Targeting of the Long Tail using Training-Time Markers",
+    "published": "2025-06-17",
+    "pdf_url": "https://arxiv.org/pdf/2506.14702v1"
+  },
+  {
+    "doc_id": "2506.14190",
+    "version_id": "2506.14190v1",
+    "title": "AsyncSwitch: Asynchronous Text-Speech Adaptation for Code-Switched ASR",
+    "published": "2025-06-17",
+    "pdf_url": "https://arxiv.org/pdf/2506.14190v1"
+  },
+  {
+    "doc_id": "2506.02689",
+    "version_id": "2506.02689v2",
+    "title": "MASTER: Enhancing Large Language Model via Multi-Agent Simulated Teaching",
+    "published": "2025-06-03",
+    "pdf_url": "https://arxiv.org/pdf/2506.02689v2"
+  },
+  {
+    "doc_id": "2506.02753",
+    "version_id": "2506.02753v1",
+    "title": "Multi-task Learning with Active Learning for Arabic Offensive Speech Detection",
+    "published": "2025-06-03",
+    "pdf_url": "https://arxiv.org/pdf/2506.02753v1"
+  },
+  {
+    "doc_id": "2506.14371",
+    "version_id": "2506.14371v1",
+    "title": "ELLIS Alicante at CQs-Gen 2025: Winning the critical thinking questions shared task: LLM-based question generation and selection",
+    "published": "2025-06-17",
+    "pdf_url": "https://arxiv.org/pdf/2506.14371v1"
+  },
+  {
+    "doc_id": "2507.12672",
+    "version_id": "2507.12672v1",
+    "title": "The first open machine translation system for the Chechen language",
+    "published": "2025-07-16",
+    "pdf_url": "https://arxiv.org/pdf/2507.12672v1"
+  },
+  {
+    "doc_id": "2507.11959",
+    "version_id": "2507.11959v1",
+    "title": "PoTPTQ: A Two-step Power-of-Two Post-training for LLMs",
+    "published": "2025-07-16",
+    "pdf_url": "https://arxiv.org/pdf/2507.11959v1"
+  },
+  {
+    "doc_id": "2507.00999",
+    "version_id": "2507.00999v1",
+    "title": "La Leaderboard: A Large Language Model Leaderboard for Spanish Varieties and Languages of Spain and Latin America",
+    "published": "2025-07-01",
+    "pdf_url": "https://arxiv.org/pdf/2507.00999v1"
+  },
+  {
+    "doc_id": "2507.11882",
+    "version_id": "2507.11882v1",
+    "title": "Marco-Bench-MIF: On Multilingual Instruction-Following Capability of Large Language Models",
+    "published": "2025-07-16",
+    "pdf_url": "https://arxiv.org/pdf/2507.11882v1"
+  },
+  {
+    "doc_id": "2507.11936",
+    "version_id": "2507.11936v6",
+    "title": "A Survey of Deep Learning for Geometry Problem Solving",
+    "published": "2025-07-16",
+    "pdf_url": "https://arxiv.org/pdf/2507.11936v6"
+  },
+  {
+    "doc_id": "2507.03067",
+    "version_id": "2507.03067v1",
+    "title": "Large Language Models for Automating Clinical Data Standardization: HL7 FHIR Use Case",
+    "published": "2025-07-03",
+    "pdf_url": "https://arxiv.org/pdf/2507.03067v1"
+  },
+  {
+    "doc_id": "2507.11972",
+    "version_id": "2507.11972v1",
+    "title": "Graph Representations for Reading Comprehension Analysis using Large Language Model and Eye-Tracking Biomarker",
+    "published": "2025-07-16",
+    "pdf_url": "https://arxiv.org/pdf/2507.11972v1"
+  },
+  {
+    "doc_id": "2507.11979",
+    "version_id": "2507.11979v2",
+    "title": "Value-Based Large Language Model Agent Simulation for Mutual Evaluation of Trust and Interpersonal Closeness",
+    "published": "2025-07-16",
+    "pdf_url": "https://arxiv.org/pdf/2507.11979v2"
+  },
+  {
+    "doc_id": "2507.21099",
+    "version_id": "2507.21099v1",
+    "title": "Rewrite-to-Rank: Optimizing Ad Visibility via Retrieval-Aware Text Rewriting",
+    "published": "2025-07-03",
+    "pdf_url": "https://arxiv.org/pdf/2507.21099v1"
+  },
+  {
+    "doc_id": "2507.02357",
+    "version_id": "2507.02357v1",
+    "title": "Coling-UniA at SciVQA 2025: Few-Shot Example Retrieval and Confidence-Informed Ensembling for Multimodal Large Language Models",
+    "published": "2025-07-03",
+    "pdf_url": "https://arxiv.org/pdf/2507.02357v1"
+  },
+  {
+    "doc_id": "2507.00601",
+    "version_id": "2507.00601v2",
+    "title": "Transferable Modeling Strategies for Low-Resource LLM Tasks: A Prompt and Alignment-Based Approach",
+    "published": "2025-07-01",
+    "pdf_url": "https://arxiv.org/pdf/2507.00601v2"
+  },
+  {
+    "doc_id": "2507.00769",
+    "version_id": "2507.00769v1",
+    "title": "LitBench: A Benchmark and Dataset for Reliable Evaluation of Creative Writing",
+    "published": "2025-07-01",
+    "pdf_url": "https://arxiv.org/pdf/2507.00769v1"
+  },
+  {
+    "doc_id": "2507.02984",
+    "version_id": "2507.02984v2",
+    "title": "From Answers to Rationales: Self-Aligning Multimodal Reasoning with Answer-Oriented Chain-of-Thought",
+    "published": "2025-07-01",
+    "pdf_url": "https://arxiv.org/pdf/2507.02984v2"
+  },
+  {
+    "doc_id": "2507.02744",
+    "version_id": "2507.02744v1",
+    "title": "Measurement of the Granularity of Vowel Production Space By Just Producible Different (JPD) Limens",
+    "published": "2025-07-03",
+    "pdf_url": "https://arxiv.org/pdf/2507.02744v1"
+  },
+  {
+    "doc_id": "2507.02506",
+    "version_id": "2507.02506v1",
+    "title": "IndianBailJudgments-1200: A Multi-Attribute Dataset for Legal NLP on Indian Bail Orders",
+    "published": "2025-07-03",
+    "pdf_url": "https://arxiv.org/pdf/2507.02506v1"
+  },
+  {
+    "doc_id": "2507.12004",
+    "version_id": "2507.12004v1",
+    "title": "Improving Data and Parameter Efficiency of Neural Language Models Using Representation Analysis",
+    "published": "2025-07-16",
+    "pdf_url": "https://arxiv.org/pdf/2507.12004v1"
+  },
+  {
+    "doc_id": "2507.12208",
+    "version_id": "2507.12208v2",
+    "title": "The Behavioural Translation Style Space: Towards simulating the temporal dynamics of affect, behaviour, and cognition in human translation production",
+    "published": "2025-07-16",
+    "pdf_url": "https://arxiv.org/pdf/2507.12208v2"
+  },
+  {
+    "doc_id": "2509.00687",
+    "version_id": "2509.00687v1",
+    "title": "Text Reinforcement for Multimodal Time Series Forecasting",
+    "published": "2025-08-31",
+    "pdf_url": "https://arxiv.org/pdf/2509.00687v1"
+  },
+  {
+    "doc_id": "2508.11429",
+    "version_id": "2508.11429v1",
+    "title": "HumorPlanSearch: Structured Planning and HuCoT for Contextual AI Humor",
+    "published": "2025-08-15",
+    "pdf_url": "https://arxiv.org/pdf/2508.11429v1"
+  },
+  {
+    "doc_id": "2509.00707",
+    "version_id": "2509.00707v2",
+    "title": "Reward-Weighted Sampling: Enhancing Non-Autoregressive Characteristics in Masked Diffusion LLMs",
+    "published": "2025-08-31",
+    "pdf_url": "https://arxiv.org/pdf/2509.00707v2"
+  },
+  {
+    "doc_id": "2508.17148",
+    "version_id": "2508.17148v1",
+    "title": "Geolocation-Aware Robust Spoken Language Identification",
+    "published": "2025-08-23",
+    "pdf_url": "https://arxiv.org/pdf/2508.17148v1"
+  },
+  {
+    "doc_id": "2508.11567",
+    "version_id": "2508.11567v1",
+    "title": "AgentMental: An Interactive Multi-Agent Framework for Explainable and Adaptive Mental Health Assessment",
+    "published": "2025-08-15",
+    "pdf_url": "https://arxiv.org/pdf/2508.11567v1"
+  },
+  {
+    "doc_id": "2508.11454",
+    "version_id": "2508.11454v1",
+    "title": "Reference Points in LLM Sentiment Analysis: The Role of Structured Context",
+    "published": "2025-08-15",
+    "pdf_url": "https://arxiv.org/pdf/2508.11454v1"
+  },
+  {
+    "doc_id": "2508.17164",
+    "version_id": "2508.17164v1",
+    "title": "The Impact of Annotator Personas on LLM Behavior Across the Perspectivism Spectrum",
+    "published": "2025-08-23",
+    "pdf_url": "https://arxiv.org/pdf/2508.17164v1"
+  },
+  {
+    "doc_id": "2509.00869",
+    "version_id": "2509.00869v1",
+    "title": "Exploring and Mitigating Fawning Hallucinations in Large Language Models",
+    "published": "2025-08-31",
+    "pdf_url": "https://arxiv.org/pdf/2509.00869v1"
+  },
+  {
+    "doc_id": "2508.11393",
+    "version_id": "2508.11393v1",
+    "title": "Rationalizing Transformer Predictions via End-To-End Differentiable Self-Training",
+    "published": "2025-08-15",
+    "pdf_url": "https://arxiv.org/pdf/2508.11393v1"
+  },
+  {
+    "doc_id": "2508.11133",
+    "version_id": "2508.11133v2",
+    "title": "MoNaCo: More Natural and Complex Questions for Reasoning Across Dozens of Documents",
+    "published": "2025-08-15",
+    "pdf_url": "https://arxiv.org/pdf/2508.11133v2"
+  },
+  {
+    "doc_id": "2508.11758",
+    "version_id": "2508.11758v2",
+    "title": "Can we Evaluate RAGs with Synthetic Data?",
+    "published": "2025-08-15",
+    "pdf_url": "https://arxiv.org/pdf/2508.11758v2"
+  },
+  {
+    "doc_id": "2509.00949",
+    "version_id": "2509.00949v1",
+    "title": "Structure and Destructure: Dual Forces in the Making of Knowledge Engines",
+    "published": "2025-08-31",
+    "pdf_url": "https://arxiv.org/pdf/2509.00949v1"
+  },
+  {
+    "doc_id": "2508.11285",
+    "version_id": "2508.11285v1",
+    "title": "AI in Mental Health: Emotional and Sentiment Analysis of Large Language Models' Responses to Depression, Anxiety, and Stress Queries",
+    "published": "2025-08-15",
+    "pdf_url": "https://arxiv.org/pdf/2508.11285v1"
+  },
+  {
+    "doc_id": "2508.11364",
+    "version_id": "2508.11364v1",
+    "title": "Feedback Indicators: The Alignment between Llama and a Teacher in Language Learning",
+    "published": "2025-08-15",
+    "pdf_url": "https://arxiv.org/pdf/2508.11364v1"
+  },
+  {
+    "doc_id": "2508.11767",
+    "version_id": "2508.11767v1",
+    "title": "Limitation Learning: Catching Adverse Dialog with GAIL",
+    "published": "2025-08-15",
+    "pdf_url": "https://arxiv.org/pdf/2508.11767v1"
+  },
+  {
+    "doc_id": "2509.00679",
+    "version_id": "2509.00679v1",
+    "title": "Router Upcycling: Leveraging Mixture-of-Routers in Mixture-of-Experts Upcycling",
+    "published": "2025-08-31",
+    "pdf_url": "https://arxiv.org/pdf/2509.00679v1"
+  },
+  {
+    "doc_id": "2509.04484",
+    "version_id": "2509.04484v3",
+    "title": "The Good, the Bad and the Constructive: Automatically Measuring Peer Review's Utility for Authors",
+    "published": "2025-08-31",
+    "pdf_url": "https://arxiv.org/pdf/2509.04484v3"
+  },
+  {
+    "doc_id": "2509.15587",
+    "version_id": "2509.15587v3",
+    "title": "DivLogicEval: A Framework for Benchmarking Logical Reasoning Evaluation in Large Language Models",
+    "published": "2025-09-19",
+    "pdf_url": "https://arxiv.org/pdf/2509.15587v3"
+  },
+  {
+    "doc_id": "2509.19369",
+    "version_id": "2509.19369v1",
+    "title": "SLM-Based Agentic AI with P-C-G: Optimized for Korean Tool Use",
+    "published": "2025-09-19",
+    "pdf_url": "https://arxiv.org/pdf/2509.19369v1"
+  },
+  {
+    "doc_id": "2509.19370",
+    "version_id": "2509.19370v1",
+    "title": "Meow: End-to-End Outline Writing for Automatic Academic Survey",
+    "published": "2025-09-19",
+    "pdf_url": "https://arxiv.org/pdf/2509.19370v1"
+  },
+  {
+    "doc_id": "2509.09708",
+    "version_id": "2509.09708v3",
+    "title": "Beyond I'm Sorry, I Can't: Dissecting Large Language Model Refusal",
+    "published": "2025-09-07",
+    "pdf_url": "https://arxiv.org/pdf/2509.09708v3"
+  },
+  {
+    "doc_id": "2509.09711",
+    "version_id": "2509.09711v2",
+    "title": "PsychiatryBench: A Multi-Task Benchmark for LLMs in Psychiatry",
+    "published": "2025-09-07",
+    "pdf_url": "https://arxiv.org/pdf/2509.09711v2"
+  },
+  {
+    "doc_id": "2509.16462",
+    "version_id": "2509.16462v2",
+    "title": "Let's Unlearn Stereotypes Before Decision-Making: Assessing the Impact of Intrinsic Bias Mitigation on Downstream Fairness in LLMs",
+    "published": "2025-09-19",
+    "pdf_url": "https://arxiv.org/pdf/2509.16462v2"
+  },
+  {
+    "doc_id": "2509.10546",
+    "version_id": "2509.10546v2",
+    "title": "Learning to Conceal Risk: Controllable Multi-turn Red Teaming for LLMs in the Financial Domain",
+    "published": "2025-09-07",
+    "pdf_url": "https://arxiv.org/pdf/2509.10546v2"
+  },
+  {
+    "doc_id": "2509.01185",
+    "version_id": "2509.01185v2",
+    "title": "Modular Techniques for Synthetic Long-Context Data Generation in Language Model Training and Evaluation",
+    "published": "2025-09-01",
+    "pdf_url": "https://arxiv.org/pdf/2509.01185v2"
+  },
+  {
+    "doc_id": "2509.15621",
+    "version_id": "2509.15621v1",
+    "title": "Concept Unlearning in Large Language Models via Self-Constructed Knowledge Triplets",
+    "published": "2025-09-19",
+    "pdf_url": "https://arxiv.org/pdf/2509.15621v1"
+  },
+  {
+    "doc_id": "2509.06100",
+    "version_id": "2509.06100v2",
+    "title": "Orthogonal Low-rank Adaptation in Lie Groups for Continual Learning of Large Language Models",
+    "published": "2025-09-07",
+    "pdf_url": "https://arxiv.org/pdf/2509.06100v2"
+  },
+  {
+    "doc_id": "2509.16375",
+    "version_id": "2509.16375v1",
+    "title": "Whisper-UT: A Unified Translation Framework for Speech and Text",
+    "published": "2025-09-19",
+    "pdf_url": "https://arxiv.org/pdf/2509.16375v1"
+  },
+  {
+    "doc_id": "2509.16093",
+    "version_id": "2509.16093v2",
+    "title": "Beyond Pointwise Scores: Decomposed Criteria-Based Evaluation of LLM Responses",
+    "published": "2025-09-19",
+    "pdf_url": "https://arxiv.org/pdf/2509.16093v2"
+  },
+  {
+    "doc_id": "2509.01790",
+    "version_id": "2509.01790v1",
+    "title": "Flaw or Artifact? Rethinking Prompt Sensitivity in Evaluating LLMs",
+    "published": "2025-09-01",
+    "pdf_url": "https://arxiv.org/pdf/2509.01790v1"
+  },
+  {
+    "doc_id": "2509.01236",
+    "version_id": "2509.01236v1",
+    "title": "Rethinking the Chain-of-Thought: The Roles of In-Context Learning and Pre-trained Priors",
+    "published": "2025-09-01",
+    "pdf_url": "https://arxiv.org/pdf/2509.01236v1"
+  },
+  {
+    "doc_id": "2509.01560",
+    "version_id": "2509.01560v3",
+    "title": "In-N-Out: A Parameter-Level API Graph Dataset for Tool Agents",
+    "published": "2025-09-01",
+    "pdf_url": "https://arxiv.org/pdf/2509.01560v3"
+  },
+  {
+    "doc_id": "2509.15837",
+    "version_id": "2509.15837v1",
+    "title": "The Curious Case of Visual Grounding: Different Effects for Speech- and Text-based Language Encoders",
+    "published": "2025-09-19",
+    "pdf_url": "https://arxiv.org/pdf/2509.15837v1"
+  },
+  {
+    "doc_id": "2509.15839",
+    "version_id": "2509.15839v1",
+    "title": "Multi-Physics: A Comprehensive Benchmark for Multimodal LLMs Reasoning on Chinese Multi-Subject Physics Problems",
+    "published": "2025-09-19",
+    "pdf_url": "https://arxiv.org/pdf/2509.15839v1"
+  },
+  {
+    "doc_id": "2510.06133",
+    "version_id": "2510.06133v3",
+    "title": "CreditDecoding: Accelerating Parallel Decoding in Diffusion Large Language Models with Trace Credit",
+    "published": "2025-10-07",
+    "pdf_url": "https://arxiv.org/pdf/2510.06133v3"
+  },
+  {
+    "doc_id": "2510.08058",
+    "version_id": "2510.08058v1",
+    "title": "FedDTRE: Federated Dialogue Generation Models Powered by Trustworthiness Evaluation",
+    "published": "2025-10-09",
+    "pdf_url": "https://arxiv.org/pdf/2510.08058v1"
+  },
+  {
+    "doc_id": "2510.08276",
+    "version_id": "2510.08276v1",
+    "title": "Beyond Turn Limits: Training Deep Search Agents with Dynamic Context Window",
+    "published": "2025-10-09",
+    "pdf_url": "https://arxiv.org/pdf/2510.08276v1"
+  },
+  {
+    "doc_id": "2510.08524",
+    "version_id": "2510.08524v1",
+    "title": "Efficient Prompt Optimisation for Legal Text Classification with Proxy Prompt Evaluator",
+    "published": "2025-10-09",
+    "pdf_url": "https://arxiv.org/pdf/2510.08524v1"
+  },
+  {
+    "doc_id": "2510.09695",
+    "version_id": "2510.09695v3",
+    "title": "Emotionally Charged, Logically Blurred: AI-driven Emotional Framing Impairs Human Fallacy Detection",
+    "published": "2025-10-09",
+    "pdf_url": "https://arxiv.org/pdf/2510.09695v3"
+  },
+  {
+    "doc_id": "2510.07962",
+    "version_id": "2510.07962v2",
+    "title": "LightReasoner: Can Small Language Models Teach Large Language Models Reasoning?",
+    "published": "2025-10-09",
+    "pdf_url": "https://arxiv.org/pdf/2510.07962v2"
+  },
+  {
+    "doc_id": "2510.07923",
+    "version_id": "2510.07923v1",
+    "title": "STEPER: Step-wise Knowledge Distillation for Enhancing Reasoning Ability in Multi-Step Retrieval-Augmented Language Models",
+    "published": "2025-10-09",
+    "pdf_url": "https://arxiv.org/pdf/2510.07923v1"
+  },
+  {
+    "doc_id": "2510.08191",
+    "version_id": "2510.08191v1",
+    "title": "Training-Free Group Relative Policy Optimization",
+    "published": "2025-10-09",
+    "pdf_url": "https://arxiv.org/pdf/2510.08191v1"
+  },
+  {
+    "doc_id": "2510.05799",
+    "version_id": "2510.05799v2",
+    "title": "Data-efficient Targeted Token-level Preference Optimization for LLM-based Text-to-Speech",
+    "published": "2025-10-07",
+    "pdf_url": "https://arxiv.org/pdf/2510.05799v2"
+  },
+  {
+    "doc_id": "2510.08098",
+    "version_id": "2510.08098v2",
+    "title": "The Price of Thought: A Multilingual Analysis of Reasoning, Performance, and Cost of Negotiation in Large Language Models",
+    "published": "2025-10-09",
+    "pdf_url": "https://arxiv.org/pdf/2510.08098v2"
+  },
+  {
+    "doc_id": "2510.05846",
+    "version_id": "2510.05846v2",
+    "title": "Luth: Efficient French Specialization for Small Language Models and Cross-Lingual Transfer",
+    "published": "2025-10-07",
+    "pdf_url": "https://arxiv.org/pdf/2510.05846v2"
+  },
+  {
+    "doc_id": "2510.08240",
+    "version_id": "2510.08240v2",
+    "title": "The Alignment Waltz: Jointly Training Agents to Collaborate for Safety",
+    "published": "2025-10-09",
+    "pdf_url": "https://arxiv.org/pdf/2510.08240v2"
+  },
+  {
+    "doc_id": "2510.10077",
+    "version_id": "2510.10077v3",
+    "title": "A-IPO: Adaptive Intent-driven Preference Optimization",
+    "published": "2025-10-11",
+    "pdf_url": "https://arxiv.org/pdf/2510.10077v3"
+  },
+  {
+    "doc_id": "2510.05769",
+    "version_id": "2510.05769v1",
+    "title": "InforME: Improving Informativeness of Abstractive Text Summarization With Informative Attention Guided by Named Entity Salience",
+    "published": "2025-10-07",
+    "pdf_url": "https://arxiv.org/pdf/2510.05769v1"
+  },
+  {
+    "doc_id": "2510.06101",
+    "version_id": "2510.06101v1",
+    "title": "The Valley of Code Reasoning: Scaling Knowledge Distillation of Large Language Models",
+    "published": "2025-10-07",
+    "pdf_url": "https://arxiv.org/pdf/2510.06101v1"
+  },
+  {
+    "doc_id": "2510.05486",
+    "version_id": "2510.05486v2",
+    "title": "Language Model as Planner and Formalizer under Constraints",
+    "published": "2025-10-07",
+    "pdf_url": "https://arxiv.org/pdf/2510.05486v2"
+  },
+  {
+    "doc_id": "2510.09994",
+    "version_id": "2510.09994v1",
+    "title": "Toward Machine Translation Literacy: How Lay Users Perceive and Rely on Imperfect Translations",
+    "published": "2025-10-11",
+    "pdf_url": "https://arxiv.org/pdf/2510.09994v1"
+  },
+  {
+    "doc_id": "2511.06222",
+    "version_id": "2511.06222v1",
+    "title": "SPA: Achieving Consensus in LLM Alignment via Self-Priority Optimization",
+    "published": "2025-11-09",
+    "pdf_url": "https://arxiv.org/pdf/2511.06222v1"
+  },
+  {
+    "doc_id": "2511.16689",
+    "version_id": "2511.16689v2",
+    "title": "Concept-Based Interpretability for Toxicity Detection",
+    "published": "2025-11-15",
+    "pdf_url": "https://arxiv.org/pdf/2511.16689v2"
+  },
+  {
+    "doc_id": "2511.12290",
+    "version_id": "2511.12290v2",
+    "title": "AugAbEx: Bridging Abstractive and Extractive Legal Summarization",
+    "published": "2025-11-15",
+    "pdf_url": "https://arxiv.org/pdf/2511.12290v2"
+  },
+  {
+    "doc_id": "2511.14685",
+    "version_id": "2511.14685v1",
+    "title": "Encoding and Understanding Astrophysical Information in Large Language Model-Generated Summaries",
+    "published": "2025-11-18",
+    "pdf_url": "https://arxiv.org/pdf/2511.14685v1"
+  },
+  {
+    "doc_id": "2511.06391",
+    "version_id": "2511.06391v3",
+    "title": "HatePrototypes: Interpretable and Transferable Representations for Implicit and Explicit Hate Speech Detection",
+    "published": "2025-11-09",
+    "pdf_url": "https://arxiv.org/pdf/2511.06391v3"
+  },
+  {
+    "doc_id": "2511.14144",
+    "version_id": "2511.14144v1",
+    "title": "Applying Relation Extraction and Graph Matching to Answering Multiple Choice Questions",
+    "published": "2025-11-18",
+    "pdf_url": "https://arxiv.org/pdf/2511.14144v1"
+  },
+  {
+    "doc_id": "2511.12213",
+    "version_id": "2511.12213v1",
+    "title": "MME-RAG: Multi-Manager-Expert Retrieval-Augmented Generation for Fine-Grained Entity Recognition in Task-Oriented Dialogues",
+    "published": "2025-11-15",
+    "pdf_url": "https://arxiv.org/pdf/2511.12213v1"
+  },
+  {
+    "doc_id": "2511.14249",
+    "version_id": "2511.14249v1",
+    "title": "Towards Authentic Movie Dubbing with Retrieve-Augmented Director-Actor Interaction Learning",
+    "published": "2025-11-18",
+    "pdf_url": "https://arxiv.org/pdf/2511.14249v1"
+  },
+  {
+    "doc_id": "2511.12159",
+    "version_id": "2511.12159v1",
+    "title": "CriticSearch: Fine-Grained Credit Assignment for Search Agents via a Retrospective Critic",
+    "published": "2025-11-15",
+    "pdf_url": "https://arxiv.org/pdf/2511.12159v1"
+  },
+  {
+    "doc_id": "2511.14366",
+    "version_id": "2511.14366v2",
+    "title": "ATLAS: A High-Difficulty, Multidisciplinary Benchmark for Frontier Scientific Reasoning",
+    "published": "2025-11-18",
+    "pdf_url": "https://arxiv.org/pdf/2511.14366v2"
+  },
+  {
+    "doc_id": "2511.14295",
+    "version_id": "2511.14295v2",
+    "title": "AraLingBench A Human-Annotated Benchmark for Evaluating Arabic Linguistic Capabilities of Large Language Models",
+    "published": "2025-11-18",
+    "pdf_url": "https://arxiv.org/pdf/2511.14295v2"
+  },
+  {
+    "doc_id": "2511.12130",
+    "version_id": "2511.12130v2",
+    "title": "PRISM of Opinions: A Persona-Reasoned Multimodal Framework for User-centric Conversational Stance Detection",
+    "published": "2025-11-15",
+    "pdf_url": "https://arxiv.org/pdf/2511.12130v2"
+  },
+  {
+    "doc_id": "2511.14258",
+    "version_id": "2511.14258v2",
+    "title": "Entropy-Guided Reasoning Compression",
+    "published": "2025-11-18",
+    "pdf_url": "https://arxiv.org/pdf/2511.14258v2"
+  },
+  {
+    "doc_id": "2511.06497",
+    "version_id": "2511.06497v1",
+    "title": "Rethinking what Matters: Effective and Robust Multilingual Realignment for Low-Resource Languages",
+    "published": "2025-11-09",
+    "pdf_url": "https://arxiv.org/pdf/2511.06497v1"
+  },
+  {
+    "doc_id": "2511.06531",
+    "version_id": "2511.06531v1",
+    "title": "Ibom NLP: A Step Toward Inclusive Natural Language Processing for Nigeria's Minority Languages",
+    "published": "2025-11-09",
+    "pdf_url": "https://arxiv.org/pdf/2511.06531v1"
+  },
+  {
+    "doc_id": "2511.14696",
+    "version_id": "2511.14696v1",
+    "title": "Subword Tokenization Strategies for Kurdish Word Embeddings",
+    "published": "2025-11-18",
+    "pdf_url": "https://arxiv.org/pdf/2511.14696v1"
+  },
+  {
+    "doc_id": "2511.12109",
+    "version_id": "2511.12109v1",
+    "title": "Exploring Parameter-Efficient Fine-Tuning and Backtranslation for the WMT 25 General Translation Task",
+    "published": "2025-11-15",
+    "pdf_url": "https://arxiv.org/pdf/2511.12109v1"
+  },
+  {
+    "doc_id": "2512.12775",
+    "version_id": "2512.12775v2",
+    "title": "Persistent Personas? Role-Playing, Instruction Following, and Safety in Extended Interactions",
+    "published": "2025-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2512.12775v2"
+  },
+  {
+    "doc_id": "2512.18399",
+    "version_id": "2512.18399v1",
+    "title": "AraToken: Optimizing Arabic Tokenization with Normalization Pipeline and Language Extension for Qwen3",
+    "published": "2025-12-20",
+    "pdf_url": "https://arxiv.org/pdf/2512.18399v1"
+  },
+  {
+    "doc_id": "2512.12245",
+    "version_id": "2512.12245v1",
+    "title": "Adversarially Probing Cross-Family Sound Symbolism in 27 Languages",
+    "published": "2025-12-13",
+    "pdf_url": "https://arxiv.org/pdf/2512.12245v1"
+  },
+  {
+    "doc_id": "2601.08842",
+    "version_id": "2601.08842v1",
+    "title": "Resisting Correction: How RLHF Makes Language Models Ignore External Safety Signals in Natural Conversation",
+    "published": "2025-12-20",
+    "pdf_url": "https://arxiv.org/pdf/2601.08842v1"
+  },
+  {
+    "doc_id": "2512.18337",
+    "version_id": "2512.18337v2",
+    "title": "Towards Efficient Agents: A Co-Design of Inference Architecture and System",
+    "published": "2025-12-20",
+    "pdf_url": "https://arxiv.org/pdf/2512.18337v2"
+  },
+  {
+    "doc_id": "2512.12337",
+    "version_id": "2512.12337v1",
+    "title": "SCIR: A Self-Correcting Iterative Refinement Framework for Enhanced Information Extraction Based on Schema",
+    "published": "2025-12-13",
+    "pdf_url": "https://arxiv.org/pdf/2512.12337v1"
+  },
+  {
+    "doc_id": "2512.18225",
+    "version_id": "2512.18225v2",
+    "title": "GeoSense-AI: Fast Location Inference from Crisis Microblogs",
+    "published": "2025-12-20",
+    "pdf_url": "https://arxiv.org/pdf/2512.18225v2"
+  },
+  {
+    "doc_id": "2512.18196",
+    "version_id": "2512.18196v2",
+    "title": "LogicReward: Incentivizing LLM Reasoning via Step-Wise Logical Supervision",
+    "published": "2025-12-20",
+    "pdf_url": "https://arxiv.org/pdf/2512.18196v2"
+  },
+  {
+    "doc_id": "2512.12716",
+    "version_id": "2512.12716v1",
+    "title": "CoDA: A Context-Decoupled Hierarchical Agent with Reinforcement Learning",
+    "published": "2025-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2512.12716v1"
+  },
+  {
+    "doc_id": "2512.18475",
+    "version_id": "2512.18475v2",
+    "title": "Research on a hybrid LSTM-CNN-Attention model for text-based web content classification",
+    "published": "2025-12-20",
+    "pdf_url": "https://arxiv.org/pdf/2512.18475v2"
+  },
+  {
+    "doc_id": "2512.12488",
+    "version_id": "2512.12488v1",
+    "title": "The American Ghost in the Machine: How language models align culturally and the effects of cultural prompting",
+    "published": "2025-12-13",
+    "pdf_url": "https://arxiv.org/pdf/2512.12488v1"
+  },
+  {
+    "doc_id": "2512.18352",
+    "version_id": "2512.18352v2",
+    "title": "LLM-based Few-Shot Early Rumor Detection with Imitation Agent",
+    "published": "2025-12-20",
+    "pdf_url": "https://arxiv.org/pdf/2512.18352v2"
+  },
+  {
+    "doc_id": "2512.12777",
+    "version_id": "2512.12777v1",
+    "title": "State over Tokens: Characterizing the Role of Reasoning Tokens",
+    "published": "2025-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2512.12777v1"
+  },
+  {
+    "doc_id": "2512.12770",
+    "version_id": "2512.12770v1",
+    "title": "Curió-Edu 7B: Examining Data Selection Impacts in LLM Continued Pretraining",
+    "published": "2025-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2512.12770v1"
+  },
+  {
+    "doc_id": "2512.12812",
+    "version_id": "2512.12812v2",
+    "title": "Does Tone Change the Answer? Evaluating Prompt Politeness Effects on Modern LLMs: GPT, Gemini, and LLaMA",
+    "published": "2025-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2512.12812v2"
+  },
+  {
+    "doc_id": "2512.12168",
+    "version_id": "2512.12168v2",
+    "title": "Diffusion Language Model Inference with Monte Carlo Tree Search",
+    "published": "2025-12-13",
+    "pdf_url": "https://arxiv.org/pdf/2512.12168v2"
+  },
+  {
+    "doc_id": "2512.18357",
+    "version_id": "2512.18357v1",
+    "title": "DACE For Railway Acronym Disambiguation",
+    "published": "2025-12-20",
+    "pdf_url": "https://arxiv.org/pdf/2512.18357v1"
+  },
+  {
+    "doc_id": "2601.17377",
+    "version_id": "2601.17377v1",
+    "title": "WarrantScore: Modeling Warrants between Claims and Evidence for Substantiation Evaluation in Peer Reviews",
+    "published": "2026-01-24",
+    "pdf_url": "https://arxiv.org/pdf/2601.17377v1"
+  },
+  {
+    "doc_id": "2601.15394",
+    "version_id": "2601.15394v2",
+    "title": "Memorization Dynamics in Knowledge Distillation for Language Models",
+    "published": "2026-01-21",
+    "pdf_url": "https://arxiv.org/pdf/2601.15394v2"
+  },
+  {
+    "doc_id": "2601.15277",
+    "version_id": "2601.15277v1",
+    "title": "Robust Fake News Detection using Large Language Models under Adversarial Sentiment Attacks",
+    "published": "2026-01-21",
+    "pdf_url": "https://arxiv.org/pdf/2601.15277v1"
+  },
+  {
+    "doc_id": "2602.15843",
+    "version_id": "2602.15843v1",
+    "title": "The Perplexity Paradox: Why Code Compresses Better Than Math in LLM Prompts",
+    "published": "2026-01-21",
+    "pdf_url": "https://arxiv.org/pdf/2602.15843v1"
+  },
+  {
+    "doc_id": "2601.06972",
+    "version_id": "2601.06972v2",
+    "title": "Categorize Early, Integrate Late: Divergent Processing Strategies in Automatic Speech Recognition",
+    "published": "2026-01-11",
+    "pdf_url": "https://arxiv.org/pdf/2601.06972v2"
+  },
+  {
+    "doc_id": "2601.06757",
+    "version_id": "2601.06757v1",
+    "title": "MTMCS-Bench: Evaluating Contextual Safety of Multimodal Large Language Models in Multi-Turn Dialogues",
+    "published": "2026-01-11",
+    "pdf_url": "https://arxiv.org/pdf/2601.06757v1"
+  },
+  {
+    "doc_id": "2601.15457",
+    "version_id": "2601.15457v1",
+    "title": "Chunking, Retrieval, and Re-ranking: An Empirical Evaluation of RAG Architectures for Policy Document Question Answering",
+    "published": "2026-01-21",
+    "pdf_url": "https://arxiv.org/pdf/2601.15457v1"
+  },
+  {
+    "doc_id": "2601.15488",
+    "version_id": "2601.15488v3",
+    "title": "Multi-Persona Thinking for Bias Mitigation in Large Language Models",
+    "published": "2026-01-21",
+    "pdf_url": "https://arxiv.org/pdf/2601.15488v3"
+  },
+  {
+    "doc_id": "2601.14903",
+    "version_id": "2601.14903v1",
+    "title": "PodBench: A Comprehensive Benchmark for Instruction-Aware Audio-Oriented Podcast Script Generation",
+    "published": "2026-01-21",
+    "pdf_url": "https://arxiv.org/pdf/2601.14903v1"
+  },
+  {
+    "doc_id": "2601.06827",
+    "version_id": "2601.06827v1",
+    "title": "PDR: A Plug-and-Play Positional Decay Framework for LLM Pre-training Data Detection",
+    "published": "2026-01-11",
+    "pdf_url": "https://arxiv.org/pdf/2601.06827v1"
+  },
+  {
+    "doc_id": "2601.06966",
+    "version_id": "2601.06966v1",
+    "title": "RealMem: Benchmarking LLMs in Real-World Memory-Driven Interaction",
+    "published": "2026-01-11",
+    "pdf_url": "https://arxiv.org/pdf/2601.06966v1"
+  },
+  {
+    "doc_id": "2601.15220",
+    "version_id": "2601.15220v2",
+    "title": "Privacy Collapse: Benign Fine-Tuning Can Break Contextual Privacy in Language Models",
+    "published": "2026-01-21",
+    "pdf_url": "https://arxiv.org/pdf/2601.15220v2"
+  },
+  {
+    "doc_id": "2601.07020",
+    "version_id": "2601.07020v2",
+    "title": "TurkBench: A Benchmark for Evaluating Turkish Large Language Models",
+    "published": "2026-01-11",
+    "pdf_url": "https://arxiv.org/pdf/2601.07020v2"
+  },
+  {
+    "doc_id": "2601.06907",
+    "version_id": "2601.06907v1",
+    "title": "Fine-grained Verbal Attack Detection via a Hierarchical Divide-and-Conquer Framework",
+    "published": "2026-01-11",
+    "pdf_url": "https://arxiv.org/pdf/2601.06907v1"
+  },
+  {
+    "doc_id": "2601.17363",
+    "version_id": "2601.17363v3",
+    "title": "Do readers prefer AI-generated Italian short stories?",
+    "published": "2026-01-24",
+    "pdf_url": "https://arxiv.org/pdf/2601.17363v3"
+  },
+  {
+    "doc_id": "2602.12285",
+    "version_id": "2602.12285v1",
+    "title": "From Biased Chatbots to Biased Agents: Examining Role Assignment Effects on LLM Agent Robustness",
+    "published": "2026-01-21",
+    "pdf_url": "https://arxiv.org/pdf/2602.12285v1"
+  },
+  {
+    "doc_id": "2602.11181",
+    "version_id": "2602.11181v2",
+    "title": "Code Mixologist : A Practitioner's Guide to Building Code-Mixed LLMs",
+    "published": "2026-01-21",
+    "pdf_url": "https://arxiv.org/pdf/2602.11181v2"
+  },
+  {
+    "doc_id": "2602.01116",
+    "version_id": "2602.01116v1",
+    "title": "Logic-Oriented Retriever Enhancement via Contrastive Learning",
+    "published": "2026-02-01",
+    "pdf_url": "https://arxiv.org/pdf/2602.01116v1"
+  },
+  {
+    "doc_id": "2602.20727",
+    "version_id": "2602.20727v1",
+    "title": "ID-LoRA: Efficient Low-Rank Adaptation Inspired by Matrix Interpolative Decomposition",
+    "published": "2026-02-24",
+    "pdf_url": "https://arxiv.org/pdf/2602.20727v1"
+  },
+  {
+    "doc_id": "2602.01170",
+    "version_id": "2602.01170v1",
+    "title": "EmoAra: Emotion-Preserving English Speech Transcription and Cross-Lingual Translation with Arabic Text-to-Speech",
+    "published": "2026-02-01",
+    "pdf_url": "https://arxiv.org/pdf/2602.01170v1"
+  },
+  {
+    "doc_id": "2602.21262",
+    "version_id": "2602.21262v4",
+    "title": "Under the Influence: Evaluating and Improving LLM Vigilance in Agentic Tasks",
+    "published": "2026-02-24",
+    "pdf_url": "https://arxiv.org/pdf/2602.21262v4"
+  },
+  {
+    "doc_id": "2602.01326",
+    "version_id": "2602.01326v1",
+    "title": "DreamOn: Diffusion Language Models For Code Infilling Beyond Fixed-size Canvas",
+    "published": "2026-02-01",
+    "pdf_url": "https://arxiv.org/pdf/2602.01326v1"
+  },
+  {
+    "doc_id": "2602.21082",
+    "version_id": "2602.21082v1",
+    "title": "Beyond the Star Rating: A Scalable Framework for Aspect-Based Sentiment Analysis Using LLMs and Text Classification",
+    "published": "2026-02-24",
+    "pdf_url": "https://arxiv.org/pdf/2602.21082v1"
+  },
+  {
+    "doc_id": "2602.20749",
+    "version_id": "2602.20749v1",
+    "title": "Explicit Grammar Semantic Feature Fusion for Robust Text Classification",
+    "published": "2026-02-24",
+    "pdf_url": "https://arxiv.org/pdf/2602.20749v1"
+  },
+  {
+    "doc_id": "2602.01362",
+    "version_id": "2602.01362v1",
+    "title": "Balancing Understanding and Generation in Discrete Diffusion Models",
+    "published": "2026-02-01",
+    "pdf_url": "https://arxiv.org/pdf/2602.01362v1"
+  },
+  {
+    "doc_id": "2602.20528",
+    "version_id": "2602.20528v1",
+    "title": "Stop-Think-AutoRegress: Language Modeling with Latent Diffusion Planning",
+    "published": "2026-02-24",
+    "pdf_url": "https://arxiv.org/pdf/2602.20528v1"
+  },
+  {
+    "doc_id": "2602.16346",
+    "version_id": "2602.16346v5",
+    "title": "Helpful to a Fault: Measuring Illicit Assistance in Multi-Turn, Multilingual LLM Agents",
+    "published": "2026-02-18",
+    "pdf_url": "https://arxiv.org/pdf/2602.16346v5"
+  },
+  {
+    "doc_id": "2602.16485",
+    "version_id": "2602.16485v2",
+    "title": "Team of Thoughts: Efficient Test-time Scaling of Agentic Systems through Orchestrated Tool Calling",
+    "published": "2026-02-18",
+    "pdf_url": "https://arxiv.org/pdf/2602.16485v2"
+  },
+  {
+    "doc_id": "2602.16704",
+    "version_id": "2602.16704v2",
+    "title": "Reinforced Fast Weights via Next-Sequence Prediction",
+    "published": "2026-02-18",
+    "pdf_url": "https://arxiv.org/pdf/2602.16704v2"
+  },
+  {
+    "doc_id": "2602.20743",
+    "version_id": "2602.20743v2",
+    "title": "Adaptive Text Anonymization: Learning Privacy-Utility Trade-offs via Prompt Optimization",
+    "published": "2026-02-24",
+    "pdf_url": "https://arxiv.org/pdf/2602.20743v2"
+  },
+  {
+    "doc_id": "2602.16189",
+    "version_id": "2602.16189v1",
+    "title": "Beyond Learning: A Training-Free Alternative to Model Adaptation",
+    "published": "2026-02-18",
+    "pdf_url": "https://arxiv.org/pdf/2602.16189v1"
+  },
+  {
+    "doc_id": "2602.01401",
+    "version_id": "2602.01401v3",
+    "title": "From Pragmas to Partners: A Symbiotic Evolution of Agentic High-Level Synthesis",
+    "published": "2026-02-01",
+    "pdf_url": "https://arxiv.org/pdf/2602.01401v3"
+  },
+  {
+    "doc_id": "2603.10012",
+    "version_id": "2603.10012v1",
+    "title": "Measuring and Eliminating Refusals in Military Large Language Models",
+    "published": "2026-02-18",
+    "pdf_url": "https://arxiv.org/pdf/2603.10012v1"
+  },
+  {
+    "doc_id": "2602.01274",
+    "version_id": "2602.01274v1",
+    "title": "PACER: Blockwise Pre-verification for Speculative Decoding with Adaptive Length",
+    "published": "2026-02-01",
+    "pdf_url": "https://arxiv.org/pdf/2602.01274v1"
+  },
+  {
+    "doc_id": "2603.01288",
+    "version_id": "2603.01288v1",
+    "title": "Efficient Extractive Summarization with MAMBA-Transformer Hybrids for Low-Resource Scenarios",
+    "published": "2026-03-01",
+    "pdf_url": "https://arxiv.org/pdf/2603.01288v1"
+  },
+  {
+    "doc_id": "2603.01185",
+    "version_id": "2603.01185v1",
+    "title": "Token-level Data Selection for Safe LLM Fine-tuning",
+    "published": "2026-03-01",
+    "pdf_url": "https://arxiv.org/pdf/2603.01185v1"
+  },
+  {
+    "doc_id": "2603.24150",
+    "version_id": "2603.24150v1",
+    "title": "A visual observation on the geometry of UMAP projections of the difference vectors of antonym and synonym word pair embeddings",
+    "published": "2026-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2603.24150v1"
+  },
+  {
+    "doc_id": "2603.01311",
+    "version_id": "2603.01311v3",
+    "title": "Catalyst-Agent: Autonomous heterogeneous catalyst screening with an LLM Agent",
+    "published": "2026-03-01",
+    "pdf_url": "https://arxiv.org/pdf/2603.01311v3"
+  },
+  {
+    "doc_id": "2603.01059",
+    "version_id": "2603.01059v3",
+    "title": "GroupGPT: A Token-efficient and Privacy-preserving Agentic Framework for Multi-User Chat Assistant",
+    "published": "2026-03-01",
+    "pdf_url": "https://arxiv.org/pdf/2603.01059v3"
+  },
+  {
+    "doc_id": "2603.23937",
+    "version_id": "2603.23937v1",
+    "title": "Dialogue to Question Generation for Evidence-based Medical Guideline Agent Development",
+    "published": "2026-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2603.23937v1"
+  },
+  {
+    "doc_id": "2603.00907",
+    "version_id": "2603.00907v2",
+    "title": "KVSlimmer: Theoretical Insights and Practical Optimizations for Asymmetric KV Merging",
+    "published": "2026-03-01",
+    "pdf_url": "https://arxiv.org/pdf/2603.00907v2"
+  },
+  {
+    "doc_id": "2604.14169",
+    "version_id": "2604.14169v1",
+    "title": "Chronological Knowledge Retrieval: A Retrieval-Augmented Generation Approach to Construction Project Documentation",
+    "published": "2026-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2604.14169v1"
+  },
+  {
+    "doc_id": "2603.13950",
+    "version_id": "2603.13950v2",
+    "title": "ToolFlood: Beyond Selection -- Hiding Valid Tools from LLM Agents via Semantic Covering",
+    "published": "2026-03-14",
+    "pdf_url": "https://arxiv.org/pdf/2603.13950v2"
+  },
+  {
+    "doc_id": "2603.24580",
+    "version_id": "2603.24580v1",
+    "title": "Retrieval Improvements Do Not Guarantee Better Answers: A Study of RAG for AI Policy QA",
+    "published": "2026-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2603.24580v1"
+  },
+  {
+    "doc_id": "2603.24012",
+    "version_id": "2603.24012v2",
+    "title": "CVPD at QIAS 2026: RAG-Guided LLM Reasoning for Al-Mawarith Share Computation and Heir Allocation",
+    "published": "2026-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2603.24012v2"
+  },
+  {
+    "doc_id": "2603.01266",
+    "version_id": "2603.01266v2",
+    "title": "A Study on Building Efficient Zero-Shot Relation Extraction Models",
+    "published": "2026-03-01",
+    "pdf_url": "https://arxiv.org/pdf/2603.01266v2"
+  },
+  {
+    "doc_id": "2603.13972",
+    "version_id": "2603.13972v1",
+    "title": "FLUX: Data Worth Training On",
+    "published": "2026-03-14",
+    "pdf_url": "https://arxiv.org/pdf/2603.13972v1"
+  },
+  {
+    "doc_id": "2603.20206",
+    "version_id": "2603.20206v2",
+    "title": "Enhancing Safety of Large Language Models via Embedding Space Separation",
+    "published": "2026-03-01",
+    "pdf_url": "https://arxiv.org/pdf/2603.20206v2"
+  },
+  {
+    "doc_id": "2603.23989",
+    "version_id": "2603.23989v1",
+    "title": "CoCR-RAG: Enhancing Retrieval-Augmented Generation in Web Q&A via Concept-oriented Context Reconstruction",
+    "published": "2026-03-25",
+    "pdf_url": "https://arxiv.org/pdf/2603.23989v1"
+  },
+  {
+    "doc_id": "2603.13725",
+    "version_id": "2603.13725v2",
+    "title": "Can We Trust LLMs on Memristors? Diving into Reasoning Ability under Non-Ideality",
+    "published": "2026-03-14",
+    "pdf_url": "https://arxiv.org/pdf/2603.13725v2"
+  },
+  {
+    "doc_id": "2603.00889",
+    "version_id": "2603.00889v2",
+    "title": "CHIMERA: Compact Synthetic Data for Generalizable LLM Reasoning",
+    "published": "2026-03-01",
+    "pdf_url": "https://arxiv.org/pdf/2603.00889v2"
+  },
+  {
+    "doc_id": "2604.22193",
+    "version_id": "2604.22193v1",
+    "title": "How Large Language Models Balance Internal Knowledge with User and Document Assertions",
+    "published": "2026-04-24",
+    "pdf_url": "https://arxiv.org/pdf/2604.22193v1"
+  },
+  {
+    "doc_id": "2604.12377",
+    "version_id": "2604.12377v1",
+    "title": "SCRIPT: A Subcharacter Compositional Representation Injection Module for Korean Pre-Trained Language Models",
+    "published": "2026-04-14",
+    "pdf_url": "https://arxiv.org/pdf/2604.12377v1"
+  },
+  {
+    "doc_id": "2604.12540",
+    "version_id": "2604.12540v1",
+    "title": "When Does Data Augmentation Help? Evaluating LLM and Back-Translation Methods for Hausa and Fongbe NLP",
+    "published": "2026-04-14",
+    "pdf_url": "https://arxiv.org/pdf/2604.12540v1"
+  },
+  {
+    "doc_id": "2604.04177",
+    "version_id": "2604.04177v2",
+    "title": "Position: Logical Soundness is not a Reliable Criterion for Neurosymbolic Fact-Checking with LLMs",
+    "published": "2026-04-05",
+    "pdf_url": "https://arxiv.org/pdf/2604.04177v2"
+  },
+  {
+    "doc_id": "2604.13197",
+    "version_id": "2604.13197v4",
+    "title": "Unleashing Implicit Rewards: Prefix-Value Learning for Distribution-Level Optimization",
+    "published": "2026-04-14",
+    "pdf_url": "https://arxiv.org/pdf/2604.13197v4"
+  },
+  {
+    "doc_id": "2604.04300",
+    "version_id": "2604.04300v1",
+    "title": "High-Stakes Personalization: Rethinking LLM Customization for Individual Investor Decision-Making",
+    "published": "2026-04-05",
+    "pdf_url": "https://arxiv.org/pdf/2604.04300v1"
+  },
+  {
+    "doc_id": "2604.12424",
+    "version_id": "2604.12424v1",
+    "title": "Decoding by Perturbation: Mitigating MLLM Hallucinations via Dynamic Textual Perturbation",
+    "published": "2026-04-14",
+    "pdf_url": "https://arxiv.org/pdf/2604.12424v1"
+  },
+  {
+    "doc_id": "2606.00022",
+    "version_id": "2606.00022v1",
+    "title": "lmfaoooo at SemEval-2026 Task 1: Humor Is an Audience. Preference Modeling for Constrained Humor Generation",
+    "published": "2026-04-14",
+    "pdf_url": "https://arxiv.org/pdf/2606.00022v1"
+  },
+  {
+    "doc_id": "2604.04020",
+    "version_id": "2604.04020v1",
+    "title": "Unmasking Hallucinations: A Causal Graph-Attention Perspective on Factual Reliability in Large Language Models",
+    "published": "2026-04-05",
+    "pdf_url": "https://arxiv.org/pdf/2604.04020v1"
+  },
+  {
+    "doc_id": "2604.22335",
+    "version_id": "2604.22335v1",
+    "title": "Context-Fidelity Boosting: Enhancing Faithful Generation through Watermark-Inspired Decoding",
+    "published": "2026-04-24",
+    "pdf_url": "https://arxiv.org/pdf/2604.22335v1"
+  },
+  {
+    "doc_id": "2604.12978",
+    "version_id": "2604.12978v1",
+    "title": "GlotOCR Bench: OCR Models Still Struggle Beyond a Handful of Unicode Scripts",
+    "published": "2026-04-14",
+    "pdf_url": "https://arxiv.org/pdf/2604.12978v1"
+  },
+  {
+    "doc_id": "2604.23009",
+    "version_id": "2604.23009v1",
+    "title": "Chinese-SkillSpan: A Span-Level Dataset for ESCO-Aligned Competency Extraction from Chinese Job Ads",
+    "published": "2026-04-24",
+    "pdf_url": "https://arxiv.org/pdf/2604.23009v1"
+  },
+  {
+    "doc_id": "2604.12651",
+    "version_id": "2604.12651v1",
+    "title": "Learning Chain Of Thoughts Prompts for Predicting Entities, Relations, and even Literals on Knowledge Graphs",
+    "published": "2026-04-14",
+    "pdf_url": "https://arxiv.org/pdf/2604.12651v1"
+  },
+  {
+    "doc_id": "2604.22750",
+    "version_id": "2604.22750v4",
+    "title": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks",
+    "published": "2026-04-24",
+    "pdf_url": "https://arxiv.org/pdf/2604.22750v4"
+  },
+  {
+    "doc_id": "2604.12477",
+    "version_id": "2604.12477v1",
+    "title": "Mining Large Language Models for Low-Resource Language Data: Comparing Elicitation Strategies for Hausa and Fongbe",
+    "published": "2026-04-14",
+    "pdf_url": "https://arxiv.org/pdf/2604.12477v1"
+  },
+  {
+    "doc_id": "2604.04017",
+    "version_id": "2604.04017v1",
+    "title": "GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces",
+    "published": "2026-04-05",
+    "pdf_url": "https://arxiv.org/pdf/2604.04017v1"
+  },
+  {
+    "doc_id": "2605.23039",
+    "version_id": "2605.23039v1",
+    "title": "Do Language Models Know What Not to Say? Causal Evidence for Statistical Preemption in LLMs",
+    "published": "2026-05-21",
+    "pdf_url": "https://arxiv.org/pdf/2605.23039v1"
+  },
+  {
+    "doc_id": "2605.04221",
+    "version_id": "2605.04221v2",
+    "title": "Self-Prompting Small Language Models for Privacy-Sensitive Clinical Information Extraction",
+    "published": "2026-05-05",
+    "pdf_url": "https://arxiv.org/pdf/2605.04221v2"
+  },
+  {
+    "doc_id": "2605.04278",
+    "version_id": "2605.04278v1",
+    "title": "Material Database Agent: A Multimodal Agentic Framework for Scientific Literature Mining",
+    "published": "2026-05-05",
+    "pdf_url": "https://arxiv.org/pdf/2605.04278v1"
+  },
+  {
+    "doc_id": "2605.22203",
+    "version_id": "2605.22203v1",
+    "title": "Evaluation of Chunking Strategies for Effective Text Embedding in Low-Resource Language on Agricultural Documents",
+    "published": "2026-05-21",
+    "pdf_url": "https://arxiv.org/pdf/2605.22203v1"
+  },
+  {
+    "doc_id": "2605.03969",
+    "version_id": "2605.03969v1",
+    "title": "Feature-Augmented Transformers for Robust AI-Text Detection Across Domains and Generators",
+    "published": "2026-05-05",
+    "pdf_url": "https://arxiv.org/pdf/2605.03969v1"
+  },
+  {
+    "doc_id": "2605.22411",
+    "version_id": "2605.22411v2",
+    "title": "DeferMem: Query-Time Evidence Distillation via Reinforcement Learning for Long-Term Agent Memory",
+    "published": "2026-05-21",
+    "pdf_url": "https://arxiv.org/pdf/2605.22411v2"
+  },
+  {
+    "doc_id": "2605.03534",
+    "version_id": "2605.03534v2",
+    "title": "SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation",
+    "published": "2026-05-05",
+    "pdf_url": "https://arxiv.org/pdf/2605.03534v2"
+  },
+  {
+    "doc_id": "2605.03472",
+    "version_id": "2605.03472v2",
+    "title": "Auditing Stealth Sycophancy in Mental-Health Dialogue: Structured Clinical-State Diagnostics and Clean Matched Benchmarks",
+    "published": "2026-05-05",
+    "pdf_url": "https://arxiv.org/pdf/2605.03472v2"
+  },
+  {
+    "doc_id": "2605.22501",
+    "version_id": "2605.22501v1",
+    "title": "BeLink: Biomedical Entity Linking Meets Generative Re-Ranking",
+    "published": "2026-05-21",
+    "pdf_url": "https://arxiv.org/pdf/2605.22501v1"
+  },
+  {
+    "doc_id": "2605.03720",
+    "version_id": "2605.03720v1",
+    "title": "Rose-SQL: Role-State Evolution Guided Structured Reasoning for Multi-Turn Text-to-SQL",
+    "published": "2026-05-05",
+    "pdf_url": "https://arxiv.org/pdf/2605.03720v1"
+  },
+  {
+    "doc_id": "2605.03792",
+    "version_id": "2605.03792v1",
+    "title": "TriBench-Ko: Evaluating LLM Risks in Judicial Workflows",
+    "published": "2026-05-05",
+    "pdf_url": "https://arxiv.org/pdf/2605.03792v1"
+  },
+  {
+    "doc_id": "2605.23043",
+    "version_id": "2605.23043v1",
+    "title": "HawkesLLM: Semantic Uncertainty Propagation in Agentic Text Simulation",
+    "published": "2026-05-21",
+    "pdf_url": "https://arxiv.org/pdf/2605.23043v1"
+  },
+  {
+    "doc_id": "2605.03440",
+    "version_id": "2605.03440v1",
+    "title": "A Comparison of Traditional Machine Learning Algorithms and LSTM-Based Deep Learning Models for Email Sentiment Analysis",
+    "published": "2026-05-05",
+    "pdf_url": "https://arxiv.org/pdf/2605.03440v1"
+  },
+  {
+    "doc_id": "2605.23721",
+    "version_id": "2605.23721v1",
+    "title": "Is a Document Educational or Just Wikipedia-Style? -- Pitfalls of Classifier-Based Quality Filtering",
+    "published": "2026-05-21",
+    "pdf_url": "https://arxiv.org/pdf/2605.23721v1"
+  },
+  {
+    "doc_id": "2605.22734",
+    "version_id": "2605.22734v1",
+    "title": "ChronoMedKG: A Temporally-Grounded Biomedical Knowledge Graph and Benchmark for Clinical Reasoning",
+    "published": "2026-05-21",
+    "pdf_url": "https://arxiv.org/pdf/2605.22734v1"
+  },
+  {
+    "doc_id": "2605.23093",
+    "version_id": "2605.23093v1",
+    "title": "A Comparative Evaluation of Structural Topic Models and BERTopic for Short, Open-Ended Survey Responses",
+    "published": "2026-05-21",
+    "pdf_url": "https://arxiv.org/pdf/2605.23093v1"
+  },
+  {
+    "doc_id": "2606.13317",
+    "version_id": "2606.13317v2",
+    "title": "SkillCAT: Contrastive, Assessment-Augmented and Topology-AwareSkill Self-Evolution for LLM Agents",
+    "published": "2026-06-11",
+    "pdf_url": "https://arxiv.org/pdf/2606.13317v2"
+  },
+  {
+    "doc_id": "2606.13411",
+    "version_id": "2606.13411v1",
+    "title": "An End-to-End Hybrid Framework for Rumour Detection in Low-Resources Algerian Dialect",
+    "published": "2026-06-11",
+    "pdf_url": "https://arxiv.org/pdf/2606.13411v1"
+  },
+  {
+    "doc_id": "2606.03773",
+    "version_id": "2606.03773v2",
+    "title": "KletterMix: Climbing Toward High-Quality German Pretraining Data - The Full Report",
+    "published": "2026-06-02",
+    "pdf_url": "https://arxiv.org/pdf/2606.03773v2"
+  },
+  {
+    "doc_id": "2606.03728",
+    "version_id": "2606.03728v1",
+    "title": "Re-Ranking Through an Attribution Lens for Citation Quality in Legal QA",
+    "published": "2026-06-02",
+    "pdf_url": "https://arxiv.org/pdf/2606.03728v1"
+  },
+  {
+    "doc_id": "2606.03301",
+    "version_id": "2606.03301v1",
+    "title": "SagaQA: A Multi-hop Reasoning Benchmark for Long-form Narrative Understanding in TV Series",
+    "published": "2026-06-02",
+    "pdf_url": "https://arxiv.org/pdf/2606.03301v1"
+  },
+  {
+    "doc_id": "2606.04160",
+    "version_id": "2606.04160v3",
+    "title": "Decomposing Refusal Steering in Mixture-of-Experts Models",
+    "published": "2026-06-02",
+    "pdf_url": "https://arxiv.org/pdf/2606.04160v3"
+  },
+  {
+    "doc_id": "2606.03650",
+    "version_id": "2606.03650v2",
+    "title": "CoEval: Ranking Language Models for Custom Tasks Without Labeled Data or Trustworthy Benchmarks",
+    "published": "2026-06-02",
+    "pdf_url": "https://arxiv.org/pdf/2606.03650v2"
+  },
+  {
+    "doc_id": "2606.23217",
+    "version_id": "2606.23217v1",
+    "title": "MuPPET: A Benchmark for Contextual Privacy of LLM Assistants in Multi-Party Conversations",
+    "published": "2026-06-22",
+    "pdf_url": "https://arxiv.org/pdf/2606.23217v1"
+  },
+  {
+    "doc_id": "2606.03284",
+    "version_id": "2606.03284v1",
+    "title": "SEA-NLI: Natural Language Inference as a Lens into Southeast Asian Cultural Understanding",
+    "published": "2026-06-02",
+    "pdf_url": "https://arxiv.org/pdf/2606.03284v1"
+  },
+  {
+    "doc_id": "2606.12807",
+    "version_id": "2606.12807v2",
+    "title": "Detect, Remask, Repair: Diffusion Editing for Faithful Summarization of Evolving Contexts",
+    "published": "2026-06-11",
+    "pdf_url": "https://arxiv.org/pdf/2606.12807v2"
+  },
+  {
+    "doc_id": "2606.23525",
+    "version_id": "2606.23525v2",
+    "title": "Self-Compacting Language Model Agents",
+    "published": "2026-06-22",
+    "pdf_url": "https://arxiv.org/pdf/2606.23525v2"
+  },
+  {
+    "doc_id": "2606.13044",
+    "version_id": "2606.13044v1",
+    "title": "No Hidden Prompts Needed! You Can Game AI Peer Review with Presentation-Only Revisions",
+    "published": "2026-06-11",
+    "pdf_url": "https://arxiv.org/pdf/2606.13044v1"
+  },
+  {
+    "doc_id": "2606.13218",
+    "version_id": "2606.13218v2",
+    "title": "When Similar Means Different: Evaluating LLMs on Arabic--Hebrew Cognates",
+    "published": "2026-06-11",
+    "pdf_url": "https://arxiv.org/pdf/2606.13218v2"
+  },
+  {
+    "doc_id": "2606.03957",
+    "version_id": "2606.03957v1",
+    "title": "Efficient ASR Training with Conversations that Never Happened",
+    "published": "2026-06-02",
+    "pdf_url": "https://arxiv.org/pdf/2606.03957v1"
+  },
+  {
+    "doc_id": "2606.03363",
+    "version_id": "2606.03363v3",
+    "title": "EntSQL: A Benchmark for Grounding Text-to-SQL in Long-Context Enterprise Knowledge",
+    "published": "2026-06-02",
+    "pdf_url": "https://arxiv.org/pdf/2606.03363v3"
+  },
+  {
+    "doc_id": "2606.12941",
+    "version_id": "2606.12941v2",
+    "title": "Multi-Turn Reasoning When Context Arrives in Pieces: Scalable Sharding and Memory-Augmented RL",
+    "published": "2026-06-11",
+    "pdf_url": "https://arxiv.org/pdf/2606.12941v2"
+  },
+  {
+    "doc_id": "2607.05013",
+    "version_id": "2607.05013v1",
+    "title": "Knowledge Knows, Verbalization Tells: Disentangling Latent Directions for Mathematical Solvability in LLMs",
+    "published": "2026-07-06",
+    "pdf_url": "https://arxiv.org/pdf/2607.05013v1"
+  },
+  {
+    "doc_id": "2607.13260",
+    "version_id": "2607.13260v1",
+    "title": "Discourse-Aware Policy Analysis with Argumentation: A Hybrid LLM-Symbolic Framework for Disaster Governance",
+    "published": "2026-07-14",
+    "pdf_url": "https://arxiv.org/pdf/2607.13260v1"
+  },
+  {
+    "doc_id": "2609.17538",
+    "version_id": "2609.17538v2",
+    "title": "From Pixels to Pairs: A Comprehensive Benchmark of LLM-Driven Key-Value Extraction in Noisy Document Settings",
+    "published": "2026-07-14",
+    "pdf_url": "https://arxiv.org/pdf/2609.17538v2"
+  },
+  {
+    "doc_id": "2607.27228",
+    "version_id": "2607.27228v1",
+    "title": "AI-assisted pre-review of open-source software submissions: an experience report from BOSC 2026",
+    "published": "2026-07-14",
+    "pdf_url": "https://arxiv.org/pdf/2607.27228v1"
+  },
+  {
+    "doc_id": "2607.05623",
+    "version_id": "2607.05623v3",
+    "title": "NAVER LABS System Re-implementation for the IWSLT 2026 Instruction-Following Task",
+    "published": "2026-07-06",
+    "pdf_url": "https://arxiv.org/pdf/2607.05623v3"
+  },
+  {
+    "doc_id": "2607.12334",
+    "version_id": "2607.12334v1",
+    "title": "QUBO-Optimized Evidence Selection for Retrieval-Augmented Question Answering with Unconventional Solvers",
+    "published": "2026-07-14",
+    "pdf_url": "https://arxiv.org/pdf/2607.12334v1"
+  },
+  {
+    "doc_id": "2607.04576",
+    "version_id": "2607.04576v2",
+    "title": "Progressive Disclosure for LLM-Maintained Wiki Knowledge Bases: a Preregistered Ablation",
+    "published": "2026-07-06",
+    "pdf_url": "https://arxiv.org/pdf/2607.04576v2"
+  },
+  {
+    "doc_id": "2607.05069",
+    "version_id": "2607.05069v2",
+    "title": "VetoRAG: Claim-Graph Defense against Misinformation in Long-Form RAG",
+    "published": "2026-07-06",
+    "pdf_url": "https://arxiv.org/pdf/2607.05069v2"
+  },
+  {
+    "doc_id": "2607.14147",
+    "version_id": "2607.14147v1",
+    "title": "Breaking Refusal in the First Half: A Mechanistic Study of the Prefill Jailbreak",
+    "published": "2026-07-14",
+    "pdf_url": "https://arxiv.org/pdf/2607.14147v1"
+  },
+  {
+    "doc_id": "2607.05679",
+    "version_id": "2607.05679v1",
+    "title": "RPAM: A Principled Metric for Evaluating Associations in Language Models with High Predictive Validity in Downstream Outputs",
+    "published": "2026-07-06",
+    "pdf_url": "https://arxiv.org/pdf/2607.05679v1"
+  },
+  {
+    "doc_id": "2607.04962",
+    "version_id": "2607.04962v2",
+    "title": "Who's Behind It? Annotating and Extracting Conspiratorial Actors from German Telegram Posts",
+    "published": "2026-07-06",
+    "pdf_url": "https://arxiv.org/pdf/2607.04962v2"
+  },
+  {
+    "doc_id": "2607.04655",
+    "version_id": "2607.04655v1",
+    "title": "FormalRx: Rectify and eXamine Semantic Failures in Autoformalization",
+    "published": "2026-07-06",
+    "pdf_url": "https://arxiv.org/pdf/2607.04655v1"
+  },
+  {
+    "doc_id": "2607.12310",
+    "version_id": "2607.12310v3",
+    "title": "LakeQuest: A Three-Domain Benchmark for Grounded Question Answering across Data Lakes",
+    "published": "2026-07-14",
+    "pdf_url": "https://arxiv.org/pdf/2607.12310v3"
+  },
+  {
+    "doc_id": "2608.24901",
+    "version_id": "2608.24901v1",
+    "title": "Detection != Reliable Control: Decodable Empathy Directions Yield at Most Partial Shifts in Automated Empathy Scores",
+    "published": "2026-07-14",
+    "pdf_url": "https://arxiv.org/pdf/2608.24901v1"
+  },
+  {
+    "doc_id": "2607.10849",
+    "version_id": "2607.10849v1",
+    "title": "Capabilities of Claude Fable 5 on Biomedical Challenge Problems",
+    "published": "2026-07-12",
+    "pdf_url": "https://arxiv.org/pdf/2607.10849v1"
+  },
+  {
+    "doc_id": "2607.04581",
+    "version_id": "2607.04581v2",
+    "title": "MTEB-BR: A Text Embedding Benchmark for Brazilian Portuguese",
+    "published": "2026-07-06",
+    "pdf_url": "https://arxiv.org/pdf/2607.04581v2"
+  },
+  {
+    "doc_id": "2608.16671",
+    "version_id": "2608.16671v1",
+    "title": "Does the LM Head Create a Harmful Gradient Bottleneck? A Causal Test",
+    "published": "2026-08-17",
+    "pdf_url": "https://arxiv.org/pdf/2608.16671v1"
+  },
+  {
+    "doc_id": "2609.27773",
+    "version_id": "2609.27773v2",
+    "title": "Beyond Unsafe Detection: Counterfactually Anchored Evidence Attribution for Multi-Turn LLM Safety Failures",
+    "published": "2026-08-17",
+    "pdf_url": "https://arxiv.org/pdf/2609.27773v2"
+  },
+  {
+    "doc_id": "2608.20920",
+    "version_id": "2608.20920v2",
+    "title": "ForeDreamer: A Self-Evolving Dual-Agent Memory Architecture for Future Event Prediction",
+    "published": "2026-08-21",
+    "pdf_url": "https://arxiv.org/pdf/2608.20920v2"
+  },
+  {
+    "doc_id": "2608.20757",
+    "version_id": "2608.20757v1",
+    "title": "PSK at WMT 2026 MIST: Task-Specialized QLoRA Adapters for Multilingual Summarization and Question Answering",
+    "published": "2026-08-21",
+    "pdf_url": "https://arxiv.org/pdf/2608.20757v1"
+  },
+  {
+    "doc_id": "2608.21043",
+    "version_id": "2608.21043v1",
+    "title": "Evidence-Consistent Generative Detection under Scenario-Level Distribution Shift",
+    "published": "2026-08-21",
+    "pdf_url": "https://arxiv.org/pdf/2608.21043v1"
+  },
+  {
+    "doc_id": "2608.21074",
+    "version_id": "2608.21074v1",
+    "title": "PromptResponse: Optimizing Prompts for LLM Coding Tasks",
+    "published": "2026-08-21",
+    "pdf_url": "https://arxiv.org/pdf/2608.21074v1"
+  },
+  {
+    "doc_id": "2608.08107",
+    "version_id": "2608.08107v1",
+    "title": "NeuPAT: Neuron-aware Plasticity Allocation Tuning for Language-Preserving MLLMs",
+    "published": "2026-08-08",
+    "pdf_url": "https://arxiv.org/pdf/2608.08107v1"
+  },
+  {
+    "doc_id": "2608.16002",
+    "version_id": "2608.16002v2",
+    "title": "From Sequence to Structure: Relational Uncertainty Propagation for LLM Agents",
+    "published": "2026-08-17",
+    "pdf_url": "https://arxiv.org/pdf/2608.16002v2"
+  },
+  {
+    "doc_id": "2608.20856",
+    "version_id": "2608.20856v1",
+    "title": "Ontology-Driven Structural Regularization for Document-Level Relation Extraction",
+    "published": "2026-08-21",
+    "pdf_url": "https://arxiv.org/pdf/2608.20856v1"
+  },
+  {
+    "doc_id": "2608.16553",
+    "version_id": "2608.16553v1",
+    "title": "STAGE: Controlled Objective Admission for Multi-Preference LLM Alignment",
+    "published": "2026-08-17",
+    "pdf_url": "https://arxiv.org/pdf/2608.16553v1"
+  },
+  {
+    "doc_id": "2608.21019",
+    "version_id": "2608.21019v1",
+    "title": "Target-Aware Calibration Data Selection for Preserving Uncertainty in Quantized Language Models",
+    "published": "2026-08-21",
+    "pdf_url": "https://arxiv.org/pdf/2608.21019v1"
+  },
+  {
+    "doc_id": "2608.16386",
+    "version_id": "2608.16386v2",
+    "title": "Mint-Agent: Introducing Finance-Native Agentic Foundation Models",
+    "published": "2026-08-17",
+    "pdf_url": "https://arxiv.org/pdf/2608.16386v2"
+  },
+  {
+    "doc_id": "2608.21236",
+    "version_id": "2608.21236v1",
+    "title": "RARE: Decoupling Representation Steering from Expert Routing in Mixture-of-Experts Language Models",
+    "published": "2026-08-21",
+    "pdf_url": "https://arxiv.org/pdf/2608.21236v1"
+  },
+  {
+    "doc_id": "2608.21315",
+    "version_id": "2608.21315v1",
+    "title": "Prompt-Model Interaction Reaches the Fixed Points: A deterministic, task-free structural readout -- and the factorizations of it that failed",
+    "published": "2026-08-21",
+    "pdf_url": "https://arxiv.org/pdf/2608.21315v1"
+  },
+  {
+    "doc_id": "2608.21206",
+    "version_id": "2608.21206v1",
+    "title": "No PUN Intended: Plausible Unknown Names for Person-Centred LLM Evaluation",
+    "published": "2026-08-21",
+    "pdf_url": "https://arxiv.org/pdf/2608.21206v1"
+  },
+  {
+    "doc_id": "2608.21559",
+    "version_id": "2608.21559v1",
+    "title": "Evidence-State Reliability Under Controlled Degradation: Parser-Validity Divergence in a Multi-Stage LLM Pipeline",
+    "published": "2026-08-21",
+    "pdf_url": "https://arxiv.org/pdf/2608.21559v1"
+  },
+  {
+    "doc_id": "2609.36139",
+    "version_id": "2609.36139v1",
+    "title": "Language Models Are \"Insecure\" Reporters",
+    "published": "2026-09-28",
+    "pdf_url": "https://arxiv.org/pdf/2609.36139v1"
+  },
+  {
+    "doc_id": "2609.35748",
+    "version_id": "2609.35748v1",
+    "title": "Improving Test-Time Scaling with Adaptive Looped Transformers",
+    "published": "2026-09-28",
+    "pdf_url": "https://arxiv.org/pdf/2609.35748v1"
+  },
+  {
+    "doc_id": "2609.36399",
+    "version_id": "2609.36399v2",
+    "title": "Calibrated to Whom? Persona and Language Effects on Cultural Values in JEV",
+    "published": "2026-09-28",
+    "pdf_url": "https://arxiv.org/pdf/2609.36399v2"
+  },
+  {
+    "doc_id": "2609.31687",
+    "version_id": "2609.31687v1",
+    "title": "Verification of PETSc with CIVL using LLM-generated ACSL contracts and deterministic driver generation",
+    "published": "2026-09-16",
+    "pdf_url": "https://arxiv.org/pdf/2609.31687v1"
+  },
+  {
+    "doc_id": "2609.18284",
+    "version_id": "2609.18284v2",
+    "title": "Made in Hungary: Comments on the performance of generative language models",
+    "published": "2026-09-16",
+    "pdf_url": "https://arxiv.org/pdf/2609.18284v2"
+  },
+  {
+    "doc_id": "2609.35564",
+    "version_id": "2609.35564v1",
+    "title": "Almieyar: A Culturally Grounded Benchmark for Multi-Dialect Arabic Speech Recognition",
+    "published": "2026-09-28",
+    "pdf_url": "https://arxiv.org/pdf/2609.35564v1"
+  },
+  {
+    "doc_id": "2609.18135",
+    "version_id": "2609.18135v1",
+    "title": "DualSQL: Text-to-SQL with Multi-Agent Reinforcement Learning",
+    "published": "2026-09-16",
+    "pdf_url": "https://arxiv.org/pdf/2609.18135v1"
+  },
+  {
+    "doc_id": "2609.14825",
+    "version_id": "2609.14825v1",
+    "title": "Route, Don't Fix: Regime-Dependent Decoding Correction and a Trajectory-Gated Router for Reliable Clinical LLM Answer Selection",
+    "published": "2026-09-13",
+    "pdf_url": "https://arxiv.org/pdf/2609.14825v1"
+  },
+  {
+    "doc_id": "2609.35791",
+    "version_id": "2609.35791v1",
+    "title": "FD-VAD: Semantic Endpoint Detection for Streaming Full-Duplex Speech",
+    "published": "2026-09-16",
+    "pdf_url": "https://arxiv.org/pdf/2609.35791v1"
+  },
+  {
+    "doc_id": "2609.18494",
+    "version_id": "2609.18494v1",
+    "title": "Size Matters: Foundation Model for Czech HTML documents",
+    "published": "2026-09-16",
+    "pdf_url": "https://arxiv.org/pdf/2609.18494v1"
+  },
+  {
+    "doc_id": "2609.18677",
+    "version_id": "2609.18677v1",
+    "title": "Voice of Reason: Reinforcement Learning for Spoken Math",
+    "published": "2026-09-16",
+    "pdf_url": "https://arxiv.org/pdf/2609.18677v1"
+  },
+  {
+    "doc_id": "2609.14795",
+    "version_id": "2609.14795v1",
+    "title": "Mind Which Bird You Favour: Parameterizing Adequacy-Fluency Balance in Meta-Evaluation of Machine Translation",
+    "published": "2026-09-13",
+    "pdf_url": "https://arxiv.org/pdf/2609.14795v1"
+  },
+  {
+    "doc_id": "2609.14528",
+    "version_id": "2609.14528v1",
+    "title": "Theseus in the Graph: Towards Traceable Multi-Hop Graph Navigation",
+    "published": "2026-09-13",
+    "pdf_url": "https://arxiv.org/pdf/2609.14528v1"
+  },
+  {
+    "doc_id": "2610.06897",
+    "version_id": "2610.06897v1",
+    "title": "Capacity, Responsiveness and Alignment: What Makes a Latent Structure Actionable",
+    "published": "2026-09-28",
+    "pdf_url": "https://arxiv.org/pdf/2610.06897v1"
+  },
+  {
+    "doc_id": "2609.18274",
+    "version_id": "2609.18274v1",
+    "title": "I code or AI code: A comparative evaluation of AI-rated scores in classroom observations",
+    "published": "2026-09-16",
+    "pdf_url": "https://arxiv.org/pdf/2609.18274v1"
+  },
+  {
+    "doc_id": "2609.14570",
+    "version_id": "2609.14570v2",
+    "title": "Disentangling Topology and Diversity in Multi-Agent LLMs for Multilingual Low-Resource Emotion Detection",
+    "published": "2026-09-13",
+    "pdf_url": "https://arxiv.org/pdf/2609.14570v2"
+  },
+  {
+    "doc_id": "2610.06298",
+    "version_id": "2610.06298v1",
+    "title": "DialectSentEval 2026: Arabic Dialect Sentiment Analysis and Swapping Shared Task",
+    "published": "2026-10-05",
+    "pdf_url": "https://arxiv.org/pdf/2610.06298v1"
+  },
+  {
+    "doc_id": "2610.40611",
+    "version_id": "2610.40611v1",
+    "title": "When to Assist and What to Suggest: Joint Gating and Memory-Grounded Hint Generation in One Compact Decoder",
+    "published": "2026-10-29",
+    "pdf_url": "https://arxiv.org/pdf/2610.40611v1"
+  },
+  {
+    "doc_id": "2610.33493",
+    "version_id": "2610.33493v1",
+    "title": "Small Edits, Shifting Decisions: Benchmarking LLM Accuracy and Reliability on French Input Variants",
+    "published": "2026-10-24",
+    "pdf_url": "https://arxiv.org/pdf/2610.33493v1"
+  },
+  {
+    "doc_id": "2610.06603",
+    "version_id": "2610.06603v1",
+    "title": "Word-Level Text Unmixing via Evidence-Preserving Ownership Routing with Language Models",
+    "published": "2026-10-05",
+    "pdf_url": "https://arxiv.org/pdf/2610.06603v1"
+  },
+  {
+    "doc_id": "2610.32997",
+    "version_id": "2610.32997v1",
+    "title": "Whispering Wisely: Smart Subset Selection for ASR Fine-Tuning",
+    "published": "2026-10-05",
+    "pdf_url": "https://arxiv.org/pdf/2610.32997v1"
+  },
+  {
+    "doc_id": "2610.39919",
+    "version_id": "2610.39919v1",
+    "title": "Tokenizer Tokens Tell Training Tales",
+    "published": "2026-10-29",
+    "pdf_url": "https://arxiv.org/pdf/2610.39919v1"
+  },
+  {
+    "doc_id": "2610.33441",
+    "version_id": "2610.33441v1",
+    "title": "Quantifying Meaning with SCAPE-T: Semantic Complexity from Encoder-Only Transformer Attention",
+    "published": "2026-10-24",
+    "pdf_url": "https://arxiv.org/pdf/2610.33441v1"
+  },
+  {
+    "doc_id": "2610.40394",
+    "version_id": "2610.40394v1",
+    "title": "Scaling Mathematical Proof Supervision from Structured Textbooks",
+    "published": "2026-10-29",
+    "pdf_url": "https://arxiv.org/pdf/2610.40394v1"
+  },
+  {
+    "doc_id": "2610.06516",
+    "version_id": "2610.06516v1",
+    "title": "Test-Time Adaptation of Reasoning Strategies with Bayesian Nonparametric Memory",
+    "published": "2026-10-05",
+    "pdf_url": "https://arxiv.org/pdf/2610.06516v1"
+  },
+  {
+    "doc_id": "2610.39372",
+    "version_id": "2610.39372v1",
+    "title": "Cord: Confidence-Anchored Order Residual Decoding for Masked Diffusion Language Models",
+    "published": "2026-10-29",
+    "pdf_url": "https://arxiv.org/pdf/2610.39372v1"
+  },
+  {
+    "doc_id": "2610.40619",
+    "version_id": "2610.40619v1",
+    "title": "Testimony from Timelines: Evidence-Grounded Significance Testing of Temporal Clinical Hypotheses",
+    "published": "2026-10-29",
+    "pdf_url": "https://arxiv.org/pdf/2610.40619v1"
+  },
+  {
+    "doc_id": "2610.06360",
+    "version_id": "2610.06360v1",
+    "title": "Ontology Concept Overlap as a Training Signal: Knowledge-Grounded Reinforcement Learning for Clinical Question Answering",
+    "published": "2026-10-05",
+    "pdf_url": "https://arxiv.org/pdf/2610.06360v1"
+  },
+  {
+    "doc_id": "2610.33517",
+    "version_id": "2610.33517v1",
+    "title": "One Model, Two Paths: Balancing Single-Pass and Looped Performance in Language Models",
+    "published": "2026-10-24",
+    "pdf_url": "https://arxiv.org/pdf/2610.33517v1"
+  },
+  {
+    "doc_id": "2610.39853",
+    "version_id": "2610.39853v1",
+    "title": "KV Cache Quantization for Diffusion Language Models",
+    "published": "2026-10-29",
+    "pdf_url": "https://arxiv.org/pdf/2610.39853v1"
+  },
+  {
+    "doc_id": "2610.06825",
+    "version_id": "2610.06825v2",
+    "title": "PlotGround: Grounding Plot Digitization in Real Scientific Figures and Their Source Data",
+    "published": "2026-10-05",
+    "pdf_url": "https://arxiv.org/pdf/2610.06825v2"
+  },
+  {
+    "doc_id": "2610.33511",
+    "version_id": "2610.33511v1",
+    "title": "Towards a Learnable Retriever for Textual Graph Question Answering",
+    "published": "2026-10-24",
+    "pdf_url": "https://arxiv.org/pdf/2610.33511v1"
+  },
+  {
+    "doc_id": "2611.19286",
+    "version_id": "2611.19286v1",
+    "title": "On Representational and Functional Alignment of Training Data Attribution Methods for Language Models",
+    "published": "2026-11-14",
+    "pdf_url": "https://arxiv.org/pdf/2611.19286v1"
+  },
+  {
+    "doc_id": "2611.41807",
+    "version_id": "2611.41807v1",
+    "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41807v1"
+  },
+  {
+    "doc_id": "2611.19499",
+    "version_id": "2611.19499v1",
+    "title": "Do Probing and Steering Favor the Same Directions Within and Across Language Models?",
+    "published": "2026-11-14",
+    "pdf_url": "https://arxiv.org/pdf/2611.19499v1"
+  },
+  {
+    "doc_id": "2611.40840",
+    "version_id": "2611.40840v1",
+    "title": "Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.40840v1"
+  },
+  {
+    "doc_id": "2611.19507",
+    "version_id": "2611.19507v2",
+    "title": "Evaluating and Improving Natural Language Autoencoders",
+    "published": "2026-11-14",
+    "pdf_url": "https://arxiv.org/pdf/2611.19507v2"
+  },
+  {
+    "doc_id": "2611.41302",
+    "version_id": "2611.41302v1",
+    "title": "Evaluating Customer Simulators: How Well Do They Mimic Humans?",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41302v1"
+  },
+  {
+    "doc_id": "2611.20148",
+    "version_id": "2611.20148v1",
+    "title": "Centered Ablation: Why Last-Layer Directional Ablation Under-Fires or Collapses, and a Closed-Form Fix",
+    "published": "2026-11-15",
+    "pdf_url": "https://arxiv.org/pdf/2611.20148v1"
+  },
+  {
+    "doc_id": "2611.40858",
+    "version_id": "2611.40858v1",
+    "title": "Inflated, Deflated, Model-Specific: What a Worst-Group Gain from Prompt Optimization Measures",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.40858v1"
+  },
+  {
+    "doc_id": "2611.41565",
+    "version_id": "2611.41565v1",
+    "title": "Ignorance Is Shared, Knowledge Is Private: Efficiently Mapping Knowledge Boundaries",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41565v1"
+  },
+  {
+    "doc_id": "2611.20216",
+    "version_id": "2611.20216v2",
+    "title": "FIDEL: Abugida-Aware Pre-tokenization for Ethiopic Languages",
+    "published": "2026-11-15",
+    "pdf_url": "https://arxiv.org/pdf/2611.20216v2"
+  },
+  {
+    "doc_id": "2611.19840",
+    "version_id": "2611.19840v2",
+    "title": "Grounding Language Models in Speech Does Not Fix \"AI Flavor\": Calibrated LLM Judges, Goodhart Traps, and a Preference-Tuning Fix",
+    "published": "2026-11-15",
+    "pdf_url": "https://arxiv.org/pdf/2611.19840v2"
+  },
+  {
+    "doc_id": "2611.41563",
+    "version_id": "2611.41563v1",
+    "title": "ABAQUS: The Quantitative Language Resource Index",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41563v1"
+  },
+  {
+    "doc_id": "2611.20003",
+    "version_id": "2611.20003v2",
+    "title": "LLMs Exposed: Innovation, Reproducibility, and Transparency in Technical Reports",
+    "published": "2026-11-15",
+    "pdf_url": "https://arxiv.org/pdf/2611.20003v2"
+  },
+  {
+    "doc_id": "2611.19094",
+    "version_id": "2611.19094v1",
+    "title": "What Transfers Across Cuneiform? Script-Level Substrate and Language-Specific Regularities via Segmentation and Representation",
+    "published": "2026-11-14",
+    "pdf_url": "https://arxiv.org/pdf/2611.19094v1"
+  },
+  {
+    "doc_id": "2611.40555",
+    "version_id": "2611.40555v1",
+    "title": "Context2Agent Bench: Can an AI Agent Learn and Adapt to Changing Business Context?",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.40555v1"
+  },
+  {
+    "doc_id": "2611.19767",
+    "version_id": "2611.19767v1",
+    "title": "Logical AI OS: A Training-Free Governance Layer Outside the Model for Instruction Following -- Benefits, Costs, Failures, and the Calibration of the Measuring Instrument Itself",
+    "published": "2026-11-15",
+    "pdf_url": "https://arxiv.org/pdf/2611.19767v1"
+  }
+]
