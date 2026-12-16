@@ -1,0 +1,7 @@
+# Core + Phase 1. Model-stack dependencies (torch etc.) live in requirements-ml.txt from Phase 2.
+anthropic==2.22.0
+arxiv==4.1.1
+pymupdf==2.2
+pypdf==7.4.0
+pytest==9.2.0
+ruff==0.17.7
