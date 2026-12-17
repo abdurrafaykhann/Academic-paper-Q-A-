@@ -408,14 +408,15 @@ def write_review_sample(data_dir: Path, n: int, seed: int) -> Path:
     return path
 
 
-def score_review(path: Path) -> dict[str, Any]:
+def score_review(path: Path, reviewer: str) -> dict[str, Any]:
     with path.open(encoding="utf-8-sig", newline="") as f:
         labels = [row["pass (y/n)"].strip().lower() for row in csv.DictReader(f)]
     bad = [x for x in labels if x not in ("y", "n")]
     if bad or not labels:
         raise SystemExit(f"{len(bad)} rows are not labelled y or n")
     passed = labels.count("y")
-    return {"n": len(labels), "passed": passed, "pass_rate": passed / len(labels)}
+    rate = passed / len(labels)
+    return {"reviewer": reviewer, "n": len(labels), "passed": passed, "pass_rate": rate}
 
 
 # --- CLI --------------------------------------------------------------------------------
@@ -483,6 +484,7 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--backend", choices=["free", "anthropic", "offline"], default="free")
     ap.add_argument("--dry-run", action="store_true", help="count API calls and stop")
     ap.add_argument("--n", type=int, default=50, help="review sample size")
+    ap.add_argument("--reviewer", help="who labelled the review sample (score-review)")
     for split, count in CHUNKS_PER_DOC.items():
         ap.add_argument(f"--{split}-chunks", type=int, default=count, help="chunks per document")
     args = ap.parse_args(argv)
@@ -500,7 +502,9 @@ def main(argv: list[str] | None = None) -> None:
         path = write_review_sample(data_dir, args.n, args.seed)
         log.info("label the 'pass (y/n)' column in %s, then run score-review", path)
     else:
-        result = score_review(data_dir / "review_sample.csv")
+        if not args.reviewer:
+            ap.error("score-review needs --reviewer")
+        result = score_review(data_dir / "review_sample.csv", args.reviewer)
         write_json(args.results_dir / "question_review.json", result)
         log.info("%s", result)
 

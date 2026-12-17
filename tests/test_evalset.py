@@ -72,7 +72,7 @@ def test_near_duplicates_are_rejected():
 def test_review_requires_complete_labels(tmp_path):
     path = tmp_path / "r.csv"
     path.write_text("qid,pass (y/n)\na,y\nb,n\n", encoding="utf-8")
-    assert evalset.score_review(path)["pass_rate"] == 0.5
+    assert evalset.score_review(path, "tester")["pass_rate"] == 0.5
     path.write_text("qid,pass (y/n)\na,\n", encoding="utf-8")
     with pytest.raises(SystemExit):
-        evalset.score_review(path)
+        evalset.score_review(path, "tester")

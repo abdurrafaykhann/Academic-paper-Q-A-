@@ -1,0 +1,6 @@
+{
+  "reviewer": "claude-sonnet-5-5 (AI, not a human review)",
+  "n": 50,
+  "passed": 42,
+  "pass_rate": 0.84
+}

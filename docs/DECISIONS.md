@@ -58,9 +58,16 @@ Defaults picked where the brief was ambiguous or the hardware forced a choice.
 - Models actually used: gemini-3.5-flash-lite wrote 3,701 and, after it hit its quota,
   gemini-3.1-flash-lite wrote 2,201. No Groq model was needed. The two models are not balanced
   across splits.
-- Hand review: **not done yet**. `data/review_sample.csv` holds 50 random questions; after
-  labelling, `python -m paperqa.evalset score-review` writes the pass rate to
-  `results/question_review.json`. Phase 2 waits for this.
+- **No human hand review.** The brief asks for one; the project owner asked Claude to label
+  instead. On 2026-12-17 Claude Sonnet 5.5 labelled 50 random questions: 42 passed (84%), from
+  `results/question_review.json`. A question passed if its passage answers it and it makes sense
+  to someone who has not seen that passage. Treat this as weaker than a human check: a model is
+  judging model-written questions.
+- The 8 failures: 6 do not say enough to identify the study or method, 1 is circularly worded and
+  1 rests on a premise the passage does not support. Such questions cannot be retrieved reliably,
+  so they will lower retrieval scores for every system. The set was not filtered afterwards.
+- To replace this with a human review, relabel `data/review_sample.csv`, then run
+  `python -m paperqa.evalset score-review --reviewer human`.
 
 ## Tooling
 
