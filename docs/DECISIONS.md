@@ -52,8 +52,15 @@ Defaults picked where the brief was ambiguous or the hardware forced a choice.
 - Test and OOC questions are deduplicated first, so a train question never displaces one.
 - A first live trial showed some under-specified questions (mostly from gpt-oss), so the
   prompt now requires the research problem or domain in every question.
-- Hand review: **not done yet** (needs generated questions). `make review` writes 50 rows to
-  `data/review_sample.csv`; after labelling, `python -m paperqa.evalset score-review`.
+- Run of 2026-12-17 (counts from `data/questions.config.json` and `data/questions.jsonl`): 5,902
+  questions kept from 2,568 chunks (train 4,285, dev 444, test 926, OOC 247). Rejected: 309
+  copied, 210 meta-references, 2 near-duplicates. No chunks left pending.
+- Models actually used: gemini-3.5-flash-lite wrote 3,701 and, after it hit its quota,
+  gemini-3.1-flash-lite wrote 2,201. No Groq model was needed. The two models are not balanced
+  across splits.
+- Hand review: **not done yet**. `data/review_sample.csv` holds 50 random questions; after
+  labelling, `python -m paperqa.evalset score-review` writes the pass rate to
+  `results/question_review.json`. Phase 2 waits for this.
 
 ## Tooling
 

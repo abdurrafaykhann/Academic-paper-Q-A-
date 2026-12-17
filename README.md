@@ -3,7 +3,8 @@
 Question answering over arXiv cs.CL papers: every answer cites its passages, and the system
 refuses when the evidence is missing.
 
-**Status:** Phase 1 (corpus and eval set). No retrieval or generation results exist yet.
+**Status:** Phase 1 (corpus and eval set). The questions are generated; their hand review is still
+pending. No retrieval or generation results exist yet.
 
 ## Setup
 
