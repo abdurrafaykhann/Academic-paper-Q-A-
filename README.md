@@ -3,14 +3,13 @@
 Question answering over arXiv cs.CL papers: every answer cites its passages, and the system
 refuses when the evidence is missing.
 
-**Status:** Phase 2 (retrieval baselines and reranker) is done. Fine-tuning and generation are not
-started. The questions were checked on a 50-question sample by an AI model, not by a person
+**Status:** Phase 3 (fine-tuned embedder and reranker) is done. Generation is not started. The questions were checked on a 50-question sample by an AI model, not by a person
 ([details](docs/DECISIONS.md)).
 
-## Retrieval results so far
+## Retrieval results
 
-926 test questions over 22,075 section chunks (from `results/RESULTS.md`, written by
-`python -m paperqa.report`).
+926 test questions over 19,558 section chunks (from `results/RESULTS.md`, written by
+`python -m paperqa.report`). Models were trained on train documents only and selected on dev.
 
 | System | recall@1 | recall@5 | recall@10 | mrr@10 | ms/query |
 |---|---:|---:|---:|---:|---:|
@@ -18,11 +17,31 @@ started. The questions were checked on a 50-question sample by an AI model, not 
 | Dense (bge-small) | 0.363 | 0.654 | 0.737 | 0.483 | 26 |
 | Hybrid (RRF) | 0.481 | 0.770 | 0.860 | 0.610 | 191 |
 | Hybrid + reranker (pool 50) | 0.564 | 0.839 | 0.905 | 0.682 | 1856 |
-| Fine-tuned rows | not run | | | | |
+| + fine-tuned embedder | 0.566 | 0.846 | 0.914 | 0.685 | 1858 |
+| + fine-tuned reranker | 0.746 | 0.947 | 0.964 | 0.836 | 1781 |
+| Both fine-tuned | 0.747 | 0.949 | 0.972 | 0.837 | 1794 |
 
-The reranker improves on hybrid (recall@1 +0.083, 95% interval +0.046 to +0.120), but it does not
-beat plain BM25 (recall@10 0.905 against 0.902). The questions were written from the passages, so
-they share many words with them, which favours BM25. Latency was measured on a 2 GB laptop GPU.
+- The base reranker improves on hybrid (recall@1 +0.083, 95% interval +0.046 to +0.120) but does
+  not beat plain BM25.
+- The fine-tuned reranker is what moves the numbers: recall@1 +0.183 over hybrid + base reranker
+  (interval +0.147 to +0.217).
+- The fine-tuned embedder helps dense (recall@1 0.363 to 0.505) and hybrid (0.481 to 0.570) on its
+  own, but adds almost nothing once a reranker is applied (recall@1 +0.002 over the base).
+- The questions were written from the passages, so they share many words with them, which favours
+  BM25. Latency was measured on a 2 GB laptop GPU.
+
+## Fine-tuning
+
+Both models train on questions from the 240 train documents only; a leakage check runs before
+training and fails if any train question or chunk overlaps dev or test.
+
+```sh
+make finetune-embedder   # local GPU, about 70 min on a 2 GB card
+make finetune-reranker   # about 4 min on a Kaggle/Colab T4
+```
+
+The reranker was trained on a free Kaggle T4 (the script is the same; the data bundle was
+uploaded as a private dataset). Dev scores are in `results/finetune_*.json`.
 
 ## Setup
 
@@ -50,6 +69,7 @@ uv pip install --python .venv -r requirements-ml.txt --extra-index-url https://d
 | Count question-generation calls | `make questions-dry` | `python -m paperqa.evalset questions --dry-run` |
 | Generate questions (Gemini/Groq key) | `make questions` | `python -m paperqa.evalset questions` |
 | Retrieval baselines and ablations | `make retrieval` | `python -m paperqa.eval_retrieval` |
+| Fine-tune embedder / reranker | `make finetune-embedder` / `make finetune-reranker` | `python -m paperqa.finetune_embedder` / `python -m paperqa.finetune_reranker` |
 | Results table | `make report` | `python -m paperqa.report` |
 
 Question generation reads `GEMINI_API_KEY` and/or `GROQ_API_KEY` from the environment, or from a

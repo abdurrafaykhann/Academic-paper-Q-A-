@@ -1,7 +1,7 @@
 PY ?= python
 SEED ?= 13
 
-.PHONY: install lint format test smoke ingest splits questions-dry questions review retrieval report
+.PHONY: install lint format test smoke ingest splits questions-dry questions review retrieval report finetune-embedder finetune-reranker
 
 install:
 	$(PY) -m pip install -r requirements.txt
@@ -40,3 +40,9 @@ retrieval:
 
 report:
 	$(PY) -m paperqa.report
+
+finetune-embedder:
+	$(PY) -m paperqa.finetune_embedder --seed $(SEED) --grad-checkpoint
+
+finetune-reranker:
+	$(PY) -m paperqa.finetune_reranker --seed $(SEED)

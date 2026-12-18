@@ -95,3 +95,28 @@ Defaults picked where the brief was ambiguous or the hardware forced a choice.
 - Finding: BM25 alone (recall@1 0.569) is about as good as hybrid + reranker (0.564), and hybrid
   is worse than BM25 because the dense retriever is weak (0.363). Fine-tuning in Phase 3 targets
   exactly this gap. The offline smoke run scores 0 for section chunks by design of its fixture.
+
+## Phase 3: fine-tuning
+
+- Training uses train-document questions only (4,285). Hard negatives come from BM25 and the base
+  embedder over train chunks, excluding the positive, every chunk that counts as relevant, and
+  neighbours at distance 1. `check_no_leakage` runs before training and aborts on any overlap.
+- Embedder: in-batch plus hard-negative MultipleNegativesRankingLoss (scale 20), lr 2e-5, batch 32,
+  3 epochs, fp16, gradient checkpointing (batch 32 did not fit in 2 GB without it). Epoch chosen on
+  dev MRR@10 over a dev-documents-only index: epoch 3 (0.531 to 0.673). It trained locally (71 min).
+- Reranker: BCE on 1 positive to 4 negatives, lr 2e-5, batch 32, 2 epochs. Epoch chosen on dev MRR@10
+  when reranking BM25 top 30 over dev documents: epoch 2 (0.731 to 0.862). It trained on a free
+  Kaggle T4 because the local 2 GB GPU is slow; code was cloned from this repo, data uploaded as a
+  private dataset. Same script and seed, so the config sidecar records the Kaggle device.
+- Custom torch loops, not the sentence-transformers trainer, to avoid API drift. `USE_HUB_KERNELS=NO`
+  is set because transformers 5 otherwise tries to download hub kernels on `model.train()`.
+- The test set was read only by the final evaluations, never for selection.
+- Findings: the fine-tuned reranker gives the large gain (recall@1 0.564 to 0.746) and finally beats
+  BM25 (0.569). The fine-tuned embedder helps dense and hybrid alone but is almost redundant behind
+  a reranker (recall@1 +0.002, interval touches 0). Both together (0.747) are no better than the
+  reranker alone. The questions were generated from passages, so lexical overlap is high; results may
+  be lower on human-written questions.
+- Latency across rows is not strictly comparable: runs happened at different times on a laptop that
+  kept sleeping.
+- Fixed in README: chunk count is 19,558 (the earlier 22,075 was wrong; see the result files).
+
