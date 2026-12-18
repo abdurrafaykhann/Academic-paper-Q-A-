@@ -4,7 +4,7 @@ import argparse
 import tempfile
 from pathlib import Path
 
-from paperqa import evalset
+from paperqa import eval_retrieval, evalset, report
 from paperqa.fixtures import page_texts
 from paperqa.ingest import to_blocks
 from paperqa.utils import read_jsonl, write_json
@@ -33,6 +33,11 @@ def main(argv: list[str] | None = None) -> None:
         evalset.main(["questions", "--backend", "offline", *common])
         questions = read_jsonl(data_dir / "questions.jsonl")
         assert {q["split"] for q in questions} == set(evalset.SPLIT_FRACTIONS)
+        results = data_dir / "results"
+        out = ["--results-dir", str(results)]
+        eval_retrieval.main(["--backend", "offline", "--latency-queries", "3", *common, *out])
+        report.main(out)
+        assert "rerank" in report.load_results(results)
         print(f"smoke OK: {len(questions)} questions")
 
 

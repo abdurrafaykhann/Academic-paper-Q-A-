@@ -1,0 +1,7 @@
+# Model stack (retrieval and training). Not needed for tests or CI.
+# GPU build of torch: install with
+#   pip install -r requirements-ml.txt --extra-index-url https://download.pytorch.org/whl/cu126
+-r requirements.txt
+torch==2.14.1+cu126
+sentence-transformers==6.3.0
+transformers==5.27.1

@@ -1,7 +1,9 @@
-# Core + Phase 1. Model-stack dependencies (torch etc.) live in requirements-ml.txt from Phase 2.
+# Core. Model-stack dependencies (torch etc.) live in requirements-ml.txt.
 anthropic==2.22.0
 arxiv==4.1.1
+numpy==2.4.6
 pymupdf==2.2
 pypdf==7.4.0
 pytest==9.2.0
+rank-bm25==0.2.2
 ruff==0.17.7

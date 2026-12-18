@@ -1,7 +1,7 @@
 PY ?= python
 SEED ?= 13
 
-.PHONY: install lint format test smoke ingest splits questions-dry questions review
+.PHONY: install lint format test smoke ingest splits questions-dry questions review retrieval report
 
 install:
 	$(PY) -m pip install -r requirements.txt
@@ -34,3 +34,9 @@ questions:
 
 review:
 	$(PY) -m paperqa.evalset review --seed $(SEED) --n 50
+
+retrieval:
+	$(PY) -m paperqa.eval_retrieval --seed $(SEED)
+
+report:
+	$(PY) -m paperqa.report

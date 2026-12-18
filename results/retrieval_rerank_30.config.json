@@ -1,0 +1,17 @@
+{
+  "config": {
+    "data_dir": "data",
+    "results_dir": "results",
+    "splits": "['dev', 'test']",
+    "seed": 13,
+    "backend": "st",
+    "embedder": "BAAI/bge-small-en-v1.5",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "device": "auto",
+    "strategies": "['section', 'fixed']",
+    "pools": "[10, 30, 50, 100]",
+    "latency_queries": 100
+  },
+  "python": "3.11.16",
+  "created_at": "2026-12-18T03:04:30+00:00"
+}

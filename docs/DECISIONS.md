@@ -75,3 +75,23 @@ Defaults picked where the brief was ambiguous or the hardware forced a choice.
   gives the underlying commands.
 - `requirements.txt` stays free of torch so CI is fast; model dependencies will go in
   `requirements-ml.txt`.
+
+## Phase 2: retrieval
+
+- Relevant means the retrieved chunk is in the source document and covers at least half of the
+  source span. recall@k is a hit rate; nDCG uses a single ideal item.
+- The index text is the chunk body only (no title prefix). The index holds train, dev and test
+  documents; out-of-corpus documents are excluded. Models: BM25 (rank-bm25), `BAAI/bge-small-en-v1.5`
+  with its query prefix, RRF with k=60 over depth 100, `cross-encoder/ms-marco-MiniLM-L-6-v2`.
+- Rerank pool 50 was fixed before looking at results; the pool ablation (10/30/50/100) shows
+  30 to 100 are within noise on recall.
+- The questions were generated from section chunks, so section chunking is favoured over fixed
+  chunks in the chunking ablation. Read that comparison with this bias in mind.
+- 650 of 22,075 section chunks (3%) have under 20 words; the chunker was not changed because
+  question chunk ids refer to it.
+- Latency is the mean of 100 queries, one at a time, after scoring, on an MX550 (2 GB). The
+  laptop slept repeatedly during the run, so treat absolute numbers as rough. The ordering is
+  consistent across methods. BM25 is slow because rank-bm25 scores in pure Python.
+- Finding: BM25 alone (recall@1 0.569) is about as good as hybrid + reranker (0.564), and hybrid
+  is worse than BM25 because the dense retriever is weak (0.363). Fine-tuning in Phase 3 targets
+  exactly this gap. The offline smoke run scores 0 for section chunks by design of its fixture.
