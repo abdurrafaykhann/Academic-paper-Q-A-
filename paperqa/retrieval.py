@@ -5,6 +5,7 @@ imported only when a real model is loaded; the offline classes need numpy alone.
 """
 
 import hashlib
+import json
 import re
 import zlib
 from collections.abc import Sequence
@@ -58,17 +59,27 @@ class Embedder(Protocol):
 
 
 class SentenceEmbedder:
+    """A sentence-transformers model by hub name or local folder.
+
+    A folder written by finetune_embedder holds `paperqa_meta.json`: it says whether queries get
+    the bge prefix and gives a run id, so a retrained model never reuses another run's cached
+    embeddings.
+    """
+
     def __init__(self, name: str, device: str, batch_size: int = 64) -> None:
         from sentence_transformers import SentenceTransformer
 
-        self.name = name
+        meta_path = Path(name) / "paperqa_meta.json"
+        meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
+        self.name = f"{name}#{meta['run_id']}" if "run_id" in meta else name
+        self.use_prefix = meta.get("query_prefix", "bge" in name.lower())
         self.batch_size = batch_size
         self.model = SentenceTransformer(name, device=device)
         if device.startswith("cuda"):
             self.model.half()
 
     def encode(self, texts: Sequence[str], is_query: bool) -> np.ndarray:
-        prefix = QUERY_PREFIX if is_query and "bge" in self.name.lower() else ""
+        prefix = QUERY_PREFIX if is_query and self.use_prefix else ""
         vectors = self.model.encode(
             [prefix + t for t in texts],
             batch_size=self.batch_size,

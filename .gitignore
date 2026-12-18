@@ -10,3 +10,5 @@ data/chunks/
 data/index/
 data/questions_raw.jsonl
 *.log
+data/training/
+models/

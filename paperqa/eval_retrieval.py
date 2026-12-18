@@ -147,6 +147,8 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--strategies", nargs="+", default=["section", "fixed"], choices=STRATEGIES)
     ap.add_argument("--pools", nargs="+", type=int, default=[10, 30, 50, 100])
     ap.add_argument("--latency-queries", type=int, default=100)
+    ap.add_argument("--tag", default="", help="prefix for result names, e.g. ftemb")
+    ap.add_argument("--only", nargs="+", help="write only these result names (before the tag)")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
 
@@ -166,6 +168,10 @@ def main(argv: list[str] | None = None) -> None:
         for result in evaluate_strategy(
             strategy, chunks, questions, embedder, reranker, pools, args
         ):
+            if args.only and result["name"] not in args.only:
+                continue
+            if args.tag:
+                result["name"] = f"{args.tag}_{result['name']}"
             result["device"] = device
             path = args.results_dir / f"retrieval_{result['name']}.json"
             write_json(path, result)
