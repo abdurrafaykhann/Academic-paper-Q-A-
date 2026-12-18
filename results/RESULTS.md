@@ -22,6 +22,15 @@ Reranker against hybrid (95% interval, resampling documents):
 - recall@5: +0.069 [+0.038, +0.101]
 - recall@10: +0.045 [+0.024, +0.068]
 
+## Fine-tuned embedder alone (test)
+
+| System | recall@1 | recall@5 | recall@10 | mrr@10 | ndcg@10 | ms/query |
+|---|---:|---:|---:|---:|---:|---:|
+| Dense, base embedder | 0.363 | 0.654 | 0.737 | 0.483 | 0.544 | 26 |
+| Dense, fine-tuned embedder | not run | not run | not run | not run | not run | not run |
+| Hybrid, base embedder | 0.481 | 0.770 | 0.860 | 0.610 | 0.670 | 191 |
+| Hybrid, fine-tuned embedder | not run | not run | not run | not run | not run | not run |
+
 ## Chunking (test)
 
 | System | recall@1 | recall@5 | recall@10 | mrr@10 | ndcg@10 | ms/query |
@@ -42,3 +51,9 @@ Reranker against hybrid (95% interval, resampling documents):
 | Pool 30 | 0.567 | 0.838 | 0.906 | 0.684 | 0.738 | 1206 |
 | Pool 50 | 0.564 | 0.839 | 0.905 | 0.682 | 0.737 | 1856 |
 | Pool 100 | 0.563 | 0.835 | 0.901 | 0.680 | 0.734 | 3529 |
+
+## Fine-tuning (dev questions, used for model selection)
+
+| Model | dev mrr@10 before | dev mrr@10 after | epoch kept | train questions | time |
+|---|---:|---:|---|---:|---|
+| Reranker | 0.731 | 0.862 | 2 of 2 | 4285 | 4 min on cuda |

@@ -1,0 +1,19 @@
+{
+  "config": {
+    "data_dir": "/kaggle/input/datasets/abdurrafaykhann/paperqa-data/data",
+    "results_dir": "/kaggle/working/results",
+    "out": "/kaggle/working/models/reranker",
+    "base": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "epochs": 2,
+    "batch_size": 32,
+    "lr": 2e-05,
+    "max_len": 384,
+    "negatives_per_positive": 4,
+    "neg_top": 20,
+    "max_train_questions": 0,
+    "device": "auto",
+    "seed": 13
+  },
+  "python": "3.13.16",
+  "created_at": "2026-12-18T05:46:21+00:00"
+}
